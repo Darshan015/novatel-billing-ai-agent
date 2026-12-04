@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!requirements.txt
+!app/
+!app/*.py
+!app/rag_pipeline/
+!app/rag_pipeline/*.py
+app/voice.py
+app/setup_checkpoint_store.py
+!database/
+!database/prod-ca-2021.crt

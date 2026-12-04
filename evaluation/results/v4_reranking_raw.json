@@ -1,0 +1,1809 @@
+{
+  "Q001": {
+    "question": "How long does an approved refund take?",
+    "relevant_chunk_ids": [
+      "d3fc13f1c122d657566ef862f820e88a0e26df03d32881b96c483164449fbf52",
+      "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+      "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+      "fbc40af7bf9306d1dc743a7cf68342c6c3ce12152503999d81db1e21c5fa078e",
+      "68d0db56a386337b1325838dd64760063b8f1ca307047125e2638776542fdbec"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "d3fc13f1c122d657566ef862f820e88a0e26df03d32881b96c483164449fbf52",
+        "rank": 1,
+        "relevance_score": 0.80627924,
+        "is_relevant": true,
+        "characters": 406
+      },
+      {
+        "chunk_id": "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+        "rank": 2,
+        "relevance_score": 0.80010056,
+        "is_relevant": true,
+        "characters": 392
+      },
+      {
+        "chunk_id": "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+        "rank": 3,
+        "relevance_score": 0.78462946,
+        "is_relevant": true,
+        "characters": 549
+      },
+      {
+        "chunk_id": "fbc40af7bf9306d1dc743a7cf68342c6c3ce12152503999d81db1e21c5fa078e",
+        "rank": 4,
+        "relevance_score": 0.7830006,
+        "is_relevant": true,
+        "characters": 288
+      },
+      {
+        "chunk_id": "3729418bdd1d134ae0dfcd2a4a449747b700bd0820046e22046559d577c1b55c",
+        "rank": 5,
+        "relevance_score": 0.27387807,
+        "is_relevant": false,
+        "characters": 524
+      }
+    ]
+  },
+  "Q002": {
+    "question": "What documents are required for an individual customer account?",
+    "relevant_chunk_ids": [
+      "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+      "e8d530884fbac1867e1a0e570f1eac12b0300312dd5cd60dd10062366e7d3525",
+      "66cb24fa3dc66b8f2258c63bb2c4b72b0adc9809053ab042152603bc4fa1c5d3"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "e8d530884fbac1867e1a0e570f1eac12b0300312dd5cd60dd10062366e7d3525",
+        "rank": 1,
+        "relevance_score": 0.7354957,
+        "is_relevant": true,
+        "characters": 482
+      },
+      {
+        "chunk_id": "66cb24fa3dc66b8f2258c63bb2c4b72b0adc9809053ab042152603bc4fa1c5d3",
+        "rank": 2,
+        "relevance_score": 0.7346755,
+        "is_relevant": true,
+        "characters": 500
+      },
+      {
+        "chunk_id": "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+        "rank": 3,
+        "relevance_score": 0.7258346,
+        "is_relevant": true,
+        "characters": 550
+      },
+      {
+        "chunk_id": "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+        "rank": 4,
+        "relevance_score": 0.21928002,
+        "is_relevant": false,
+        "characters": 537
+      },
+      {
+        "chunk_id": "7a39f53c5e9e65c490e3ba815238e0cb70358af993e31a5313a403ca4be58c19",
+        "rank": 5,
+        "relevance_score": 0.19653922,
+        "is_relevant": false,
+        "characters": 293
+      }
+    ]
+  },
+  "Q003": {
+    "question": "When is a postpaid invoice due?",
+    "relevant_chunk_ids": [
+      "77bba9b3f41bdb6e180913933dad4ba480de90cd220cf55a4e45992b983c899a",
+      "329ed6911e3bfc2af8246f42b7dd33a1e89acd0cac7d51332e7aef0e2da2296e",
+      "4a9e7b2fecd69c712e339a4eadea8d2c2e617c7688ffc48c32e4a34a9de99d4b",
+      "e29fbfcb7c93b40e1bdf9d08cc686d66c870fae013624bee8ae71958dd21c49b",
+      "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+      "dfcb50a400d40d71fd4e59c59d380cfe5f10e598f890b348d578887ba0a1d3a8"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "e29fbfcb7c93b40e1bdf9d08cc686d66c870fae013624bee8ae71958dd21c49b",
+        "rank": 1,
+        "relevance_score": 0.7771064,
+        "is_relevant": true,
+        "characters": 401
+      },
+      {
+        "chunk_id": "329ed6911e3bfc2af8246f42b7dd33a1e89acd0cac7d51332e7aef0e2da2296e",
+        "rank": 2,
+        "relevance_score": 0.756271,
+        "is_relevant": true,
+        "characters": 545
+      },
+      {
+        "chunk_id": "77bba9b3f41bdb6e180913933dad4ba480de90cd220cf55a4e45992b983c899a",
+        "rank": 3,
+        "relevance_score": 0.3676478,
+        "is_relevant": true,
+        "characters": 137
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 4,
+        "relevance_score": 0.3477402,
+        "is_relevant": false,
+        "characters": 301
+      },
+      {
+        "chunk_id": "4a9e7b2fecd69c712e339a4eadea8d2c2e617c7688ffc48c32e4a34a9de99d4b",
+        "rank": 5,
+        "relevance_score": 0.31261557,
+        "is_relevant": true,
+        "characters": 200
+      }
+    ]
+  },
+  "Q004": {
+    "question": "How long do online and retail payments take to post?",
+    "relevant_chunk_ids": [
+      "296afd979c451c89400cc38e1976778a3fbb019b446bea6dccb2ad3131eb7371",
+      "1e2284656e8a91e886982dc5db5fa24306d0071628424b799a76b1667441b3d3",
+      "4a9e7b2fecd69c712e339a4eadea8d2c2e617c7688ffc48c32e4a34a9de99d4b"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1e2284656e8a91e886982dc5db5fa24306d0071628424b799a76b1667441b3d3",
+        "rank": 1,
+        "relevance_score": 0.8371907,
+        "is_relevant": true,
+        "characters": 547
+      },
+      {
+        "chunk_id": "296afd979c451c89400cc38e1976778a3fbb019b446bea6dccb2ad3131eb7371",
+        "rank": 2,
+        "relevance_score": 0.83058566,
+        "is_relevant": true,
+        "characters": 497
+      },
+      {
+        "chunk_id": "4a9e7b2fecd69c712e339a4eadea8d2c2e617c7688ffc48c32e4a34a9de99d4b",
+        "rank": 3,
+        "relevance_score": 0.7643579,
+        "is_relevant": true,
+        "characters": 200
+      },
+      {
+        "chunk_id": "329ed6911e3bfc2af8246f42b7dd33a1e89acd0cac7d51332e7aef0e2da2296e",
+        "rank": 4,
+        "relevance_score": 0.1319067,
+        "is_relevant": false,
+        "characters": 545
+      },
+      {
+        "chunk_id": "ccbe3590188343e6145d27ce7f574e665ba7d08a7a7ed353a1a014f0fa1644d4",
+        "rank": 5,
+        "relevance_score": 0.090483434,
+        "is_relevant": false,
+        "characters": 163
+      }
+    ]
+  },
+  "Q005": {
+    "question": "What is the initial response SLA for a P1 incident?",
+    "relevant_chunk_ids": [
+      "a4d92d04627490ffbe6a6c0755dfb8bd05defdf4afa0c02f9964ae83a29b4bc8",
+      "423f2a77c862d1896135e2c910cae98c8c42dbd47d6a7040c71d96f41fadcf5b",
+      "37233d894d11bfcc09b242f535427411b273a4497275e664397db5a97a888bf8"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "423f2a77c862d1896135e2c910cae98c8c42dbd47d6a7040c71d96f41fadcf5b",
+        "rank": 1,
+        "relevance_score": 0.7727224,
+        "is_relevant": true,
+        "characters": 548
+      },
+      {
+        "chunk_id": "a4d92d04627490ffbe6a6c0755dfb8bd05defdf4afa0c02f9964ae83a29b4bc8",
+        "rank": 2,
+        "relevance_score": 0.707366,
+        "is_relevant": true,
+        "characters": 466
+      },
+      {
+        "chunk_id": "37233d894d11bfcc09b242f535427411b273a4497275e664397db5a97a888bf8",
+        "rank": 3,
+        "relevance_score": 0.649559,
+        "is_relevant": true,
+        "characters": 179
+      },
+      {
+        "chunk_id": "3729418bdd1d134ae0dfcd2a4a449747b700bd0820046e22046559d577c1b55c",
+        "rank": 4,
+        "relevance_score": 0.12579206,
+        "is_relevant": false,
+        "characters": 524
+      },
+      {
+        "chunk_id": "30abe47d9f03e7da6383873cb8ba833ebb5a001f61f1dbd3baf7f7409ce4ddaf",
+        "rank": 5,
+        "relevance_score": 0.04819142,
+        "is_relevant": false,
+        "characters": 173
+      }
+    ]
+  },
+  "Q006": {
+    "question": "Who approves a refund of INR 500?",
+    "relevant_chunk_ids": [
+      "d3fc13f1c122d657566ef862f820e88a0e26df03d32881b96c483164449fbf52",
+      "86c7844d761717b79e03a9192890d3ecb97bef42973887681a725adc92040877"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "d3fc13f1c122d657566ef862f820e88a0e26df03d32881b96c483164449fbf52",
+        "rank": 1,
+        "relevance_score": 0.8330515,
+        "is_relevant": true,
+        "characters": 406
+      },
+      {
+        "chunk_id": "86c7844d761717b79e03a9192890d3ecb97bef42973887681a725adc92040877",
+        "rank": 2,
+        "relevance_score": 0.77614737,
+        "is_relevant": true,
+        "characters": 514
+      },
+      {
+        "chunk_id": "5f90ff6d17a40dfca4f49897e71bcbdd395fb9f7a05747f50be5fb2aef39f637",
+        "rank": 3,
+        "relevance_score": 0.13855334,
+        "is_relevant": false,
+        "characters": 475
+      },
+      {
+        "chunk_id": "fbc40af7bf9306d1dc743a7cf68342c6c3ce12152503999d81db1e21c5fa078e",
+        "rank": 4,
+        "relevance_score": 0.11075703,
+        "is_relevant": false,
+        "characters": 288
+      },
+      {
+        "chunk_id": "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+        "rank": 5,
+        "relevance_score": 0.10226368,
+        "is_relevant": false,
+        "characters": 392
+      }
+    ]
+  },
+  "Q007": {
+    "question": "What is the reopening window for a resolved complaint?",
+    "relevant_chunk_ids": [
+      "5ab469e48a0a6509013203d0b30094509737b6f6dddb5aa66e27d8f22eb3ebbf",
+      "3729418bdd1d134ae0dfcd2a4a449747b700bd0820046e22046559d577c1b55c",
+      "423f2a77c862d1896135e2c910cae98c8c42dbd47d6a7040c71d96f41fadcf5b",
+      "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "5ab469e48a0a6509013203d0b30094509737b6f6dddb5aa66e27d8f22eb3ebbf",
+        "rank": 1,
+        "relevance_score": 0.7758628,
+        "is_relevant": true,
+        "characters": 475
+      },
+      {
+        "chunk_id": "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1",
+        "rank": 2,
+        "relevance_score": 0.74355847,
+        "is_relevant": true,
+        "characters": 536
+      },
+      {
+        "chunk_id": "423f2a77c862d1896135e2c910cae98c8c42dbd47d6a7040c71d96f41fadcf5b",
+        "rank": 3,
+        "relevance_score": 0.7210208,
+        "is_relevant": true,
+        "characters": 548
+      },
+      {
+        "chunk_id": "3729418bdd1d134ae0dfcd2a4a449747b700bd0820046e22046559d577c1b55c",
+        "rank": 4,
+        "relevance_score": 0.5779387,
+        "is_relevant": true,
+        "characters": 524
+      },
+      {
+        "chunk_id": "a4d92d04627490ffbe6a6c0755dfb8bd05defdf4afa0c02f9964ae83a29b4bc8",
+        "rank": 5,
+        "relevance_score": 0.05459546,
+        "is_relevant": false,
+        "characters": 466
+      }
+    ]
+  },
+  "Q008": {
+    "question": "How long do I have to return broadband equipment after cancellation?",
+    "relevant_chunk_ids": [
+      "e34c9782fa359c252f0fa6a04cb0a3b564fb6500983048b0ecc19d60b6e43725",
+      "03f5537cadcfe37acba7e91fdb9489a4f7447766ae4229432a0d665f7faf72db",
+      "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "e34c9782fa359c252f0fa6a04cb0a3b564fb6500983048b0ecc19d60b6e43725",
+        "rank": 1,
+        "relevance_score": 0.8245183,
+        "is_relevant": true,
+        "characters": 481
+      },
+      {
+        "chunk_id": "03f5537cadcfe37acba7e91fdb9489a4f7447766ae4229432a0d665f7faf72db",
+        "rank": 2,
+        "relevance_score": 0.78421426,
+        "is_relevant": true,
+        "characters": 543
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 3,
+        "relevance_score": 0.5950821,
+        "is_relevant": true,
+        "characters": 301
+      },
+      {
+        "chunk_id": "430ed353d6280dbed8e20f18c787b2e5bb1fb9853522d6ec70f7f34e6c5e480c",
+        "rank": 4,
+        "relevance_score": 0.047190312,
+        "is_relevant": false,
+        "characters": 468
+      },
+      {
+        "chunk_id": "39b0b4ee93a9171f41697d9eefd3ea843b249787ed487d9fee88b2695c8d7223",
+        "rank": 5,
+        "relevance_score": 0.045443743,
+        "is_relevant": false,
+        "characters": 530
+      }
+    ]
+  },
+  "Q009": {
+    "question": "What is the NovaTel mobile APN?",
+    "relevant_chunk_ids": [
+      "64993d32579f65eb84fda0492f838f8caf61b16ccb2fa9539541ddebfe4c7599"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "64993d32579f65eb84fda0492f838f8caf61b16ccb2fa9539541ddebfe4c7599",
+        "rank": 1,
+        "relevance_score": 0.7962111,
+        "is_relevant": true,
+        "characters": 548
+      },
+      {
+        "chunk_id": "c7f7d8f0d605348bc99ec39807e7ba3809b9470df741d431e878236e4cd04d1b",
+        "rank": 2,
+        "relevance_score": 0.15752666,
+        "is_relevant": false,
+        "characters": 503
+      },
+      {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "rank": 3,
+        "relevance_score": 0.016632386,
+        "is_relevant": false,
+        "characters": 472
+      },
+      {
+        "chunk_id": "702dfae0dbecace350318f2f4fae1aa8bbb147b21c9bef95e46a10538a904c4d",
+        "rank": 4,
+        "relevance_score": 0.010816969,
+        "is_relevant": false,
+        "characters": 483
+      },
+      {
+        "chunk_id": "e3bcf5364797703156711f7784ef4637816c0378850c19b3a2253c46754f65bb",
+        "rank": 5,
+        "relevance_score": 0.009466016,
+        "is_relevant": false,
+        "characters": 514
+      }
+    ]
+  },
+  "Q010": {
+    "question": "What is the target for broadband installation?",
+    "relevant_chunk_ids": [
+      "430ed353d6280dbed8e20f18c787b2e5bb1fb9853522d6ec70f7f34e6c5e480c"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "430ed353d6280dbed8e20f18c787b2e5bb1fb9853522d6ec70f7f34e6c5e480c",
+        "rank": 1,
+        "relevance_score": 0.6816775,
+        "is_relevant": true,
+        "characters": 468
+      },
+      {
+        "chunk_id": "39b0b4ee93a9171f41697d9eefd3ea843b249787ed487d9fee88b2695c8d7223",
+        "rank": 2,
+        "relevance_score": 0.17422871,
+        "is_relevant": false,
+        "characters": 530
+      },
+      {
+        "chunk_id": "004640be9a41bc94a0658e4dc3099b1c96fa3d7f8589d633f666839fabc348ff",
+        "rank": 3,
+        "relevance_score": 0.11700441,
+        "is_relevant": false,
+        "characters": 548
+      },
+      {
+        "chunk_id": "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035",
+        "rank": 4,
+        "relevance_score": 0.045270514,
+        "is_relevant": false,
+        "characters": 545
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 5,
+        "relevance_score": 0.04319377,
+        "is_relevant": false,
+        "characters": 301
+      }
+    ]
+  },
+  "Q011": {
+    "question": "What is the target for number portability?",
+    "relevant_chunk_ids": [
+      "c7f7d8f0d605348bc99ec39807e7ba3809b9470df741d431e878236e4cd04d1b"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "c7f7d8f0d605348bc99ec39807e7ba3809b9470df741d431e878236e4cd04d1b",
+        "rank": 1,
+        "relevance_score": 0.77837753,
+        "is_relevant": true,
+        "characters": 503
+      },
+      {
+        "chunk_id": "3f2f3426edaa4f73e0488f120b788ea48bf32b68f09ba1ea82bbc69769ec935b",
+        "rank": 2,
+        "relevance_score": 0.02954369,
+        "is_relevant": false,
+        "characters": 467
+      },
+      {
+        "chunk_id": "4df4a0afd5914d2589bf7a211ec38039748affc147c554de912fd8720d513a84",
+        "rank": 3,
+        "relevance_score": 0.019202244,
+        "is_relevant": false,
+        "characters": 468
+      },
+      {
+        "chunk_id": "648aca36b1b4969f106549326f9dd67adab7f128be0c4e894882531274c7299b",
+        "rank": 4,
+        "relevance_score": 0.011150242,
+        "is_relevant": false,
+        "characters": 128
+      },
+      {
+        "chunk_id": "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7",
+        "rank": 5,
+        "relevance_score": 0.008085232,
+        "is_relevant": false,
+        "characters": 235
+      }
+    ]
+  },
+  "Q012": {
+    "question": "What happens to unused postpaid data at month end?",
+    "relevant_chunk_ids": [
+      "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+      "51a724fe7d5c4f4b8b01ce55514f1113414412a15042a996c092be3badc5eee4",
+      "648aca36b1b4969f106549326f9dd67adab7f128be0c4e894882531274c7299b"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "648aca36b1b4969f106549326f9dd67adab7f128be0c4e894882531274c7299b",
+        "rank": 1,
+        "relevance_score": 0.68436176,
+        "is_relevant": true,
+        "characters": 128
+      },
+      {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "rank": 2,
+        "relevance_score": 0.49715403,
+        "is_relevant": true,
+        "characters": 472
+      },
+      {
+        "chunk_id": "51a724fe7d5c4f4b8b01ce55514f1113414412a15042a996c092be3badc5eee4",
+        "rank": 3,
+        "relevance_score": 0.35068756,
+        "is_relevant": true,
+        "characters": 176
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 4,
+        "relevance_score": 0.28556108,
+        "is_relevant": false,
+        "characters": 301
+      },
+      {
+        "chunk_id": "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+        "rank": 5,
+        "relevance_score": 0.18024497,
+        "is_relevant": false,
+        "characters": 392
+      }
+    ]
+  },
+  "Q013": {
+    "question": "What is the late fee and grace period?",
+    "relevant_chunk_ids": [
+      "4c5e0efa94cfb184ec5bf4047f390efbd5fe81d11fd6b8902431b40255da83c9",
+      "77bba9b3f41bdb6e180913933dad4ba480de90cd220cf55a4e45992b983c899a",
+      "1e2284656e8a91e886982dc5db5fa24306d0071628424b799a76b1667441b3d3",
+      "4a9e7b2fecd69c712e339a4eadea8d2c2e617c7688ffc48c32e4a34a9de99d4b"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1e2284656e8a91e886982dc5db5fa24306d0071628424b799a76b1667441b3d3",
+        "rank": 1,
+        "relevance_score": 0.80350614,
+        "is_relevant": true,
+        "characters": 547
+      },
+      {
+        "chunk_id": "4c5e0efa94cfb184ec5bf4047f390efbd5fe81d11fd6b8902431b40255da83c9",
+        "rank": 2,
+        "relevance_score": 0.7206582,
+        "is_relevant": true,
+        "characters": 536
+      },
+      {
+        "chunk_id": "77bba9b3f41bdb6e180913933dad4ba480de90cd220cf55a4e45992b983c899a",
+        "rank": 3,
+        "relevance_score": 0.6075034,
+        "is_relevant": true,
+        "characters": 137
+      },
+      {
+        "chunk_id": "4a9e7b2fecd69c712e339a4eadea8d2c2e617c7688ffc48c32e4a34a9de99d4b",
+        "rank": 4,
+        "relevance_score": 0.45785606,
+        "is_relevant": true,
+        "characters": 200
+      },
+      {
+        "chunk_id": "03f5537cadcfe37acba7e91fdb9489a4f7447766ae4229432a0d665f7faf72db",
+        "rank": 5,
+        "relevance_score": 0.077535205,
+        "is_relevant": false,
+        "characters": 543
+      }
+    ]
+  },
+  "Q014": {
+    "question": "Can a data booster extend base plan validity?",
+    "relevant_chunk_ids": [
+      "fecaddfe55676e0fe62d3efb83a0c2edf2aec02a3261682243dce90d568c126a"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "fecaddfe55676e0fe62d3efb83a0c2edf2aec02a3261682243dce90d568c126a",
+        "rank": 1,
+        "relevance_score": 0.825804,
+        "is_relevant": true,
+        "characters": 539
+      },
+      {
+        "chunk_id": "0b1fdbccc1401ead60de7ef64d31c228dd220a295d055c5dcf281edd67a22364",
+        "rank": 2,
+        "relevance_score": 0.55045307,
+        "is_relevant": false,
+        "characters": 457
+      },
+      {
+        "chunk_id": "741af99ef85c4d9e26c55c3ef61da2dc358a549d39678564b32cbb48ab1ed107",
+        "rank": 3,
+        "relevance_score": 0.3033814,
+        "is_relevant": false,
+        "characters": 105
+      },
+      {
+        "chunk_id": "51a724fe7d5c4f4b8b01ce55514f1113414412a15042a996c092be3badc5eee4",
+        "rank": 4,
+        "relevance_score": 0.054529443,
+        "is_relevant": false,
+        "characters": 176
+      },
+      {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "rank": 5,
+        "relevance_score": 0.045423992,
+        "is_relevant": false,
+        "characters": 472
+      }
+    ]
+  },
+  "Q015": {
+    "question": "When does a postpaid downgrade take effect?",
+    "relevant_chunk_ids": [
+      "471cf657aa93ed76451f4bc87c96550fb92f561155388f78de25a4252eaa8c83",
+      "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1",
+      "3130dd8488047f985e5f559ac5e8e80697de191a506819d4f3d6c636ab0b468d",
+      "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "3130dd8488047f985e5f559ac5e8e80697de191a506819d4f3d6c636ab0b468d",
+        "rank": 1,
+        "relevance_score": 0.8387059,
+        "is_relevant": true,
+        "characters": 245
+      },
+      {
+        "chunk_id": "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1",
+        "rank": 2,
+        "relevance_score": 0.7952648,
+        "is_relevant": true,
+        "characters": 536
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 3,
+        "relevance_score": 0.73066837,
+        "is_relevant": true,
+        "characters": 301
+      },
+      {
+        "chunk_id": "471cf657aa93ed76451f4bc87c96550fb92f561155388f78de25a4252eaa8c83",
+        "rank": 4,
+        "relevance_score": 0.7193835,
+        "is_relevant": true,
+        "characters": 191
+      },
+      {
+        "chunk_id": "702dfae0dbecace350318f2f4fae1aa8bbb147b21c9bef95e46a10538a904c4d",
+        "rank": 5,
+        "relevance_score": 0.34997708,
+        "is_relevant": false,
+        "characters": 483
+      }
+    ]
+  },
+  "Q016": {
+    "question": "My bank account was charged twice. What should I provide for review?",
+    "relevant_chunk_ids": [
+      "296afd979c451c89400cc38e1976778a3fbb019b446bea6dccb2ad3131eb7371",
+      "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+      "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "296afd979c451c89400cc38e1976778a3fbb019b446bea6dccb2ad3131eb7371",
+        "rank": 1,
+        "relevance_score": 0.66606605,
+        "is_relevant": true,
+        "characters": 497
+      },
+      {
+        "chunk_id": "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+        "rank": 2,
+        "relevance_score": 0.60739726,
+        "is_relevant": true,
+        "characters": 392
+      },
+      {
+        "chunk_id": "aee26f0966bf83ebf66eeb6ea15df309f30de61b02753805860dcd99584b0589",
+        "rank": 3,
+        "relevance_score": 0.41615862,
+        "is_relevant": false,
+        "characters": 434
+      },
+      {
+        "chunk_id": "ef58912f53380f7b0954e0fa550caebf721e9b4c04b4354a92dd8e7574d1fa36",
+        "rank": 4,
+        "relevance_score": 0.2859352,
+        "is_relevant": false,
+        "characters": 176
+      },
+      {
+        "chunk_id": "13a911663c7f716d230d0befa52b78430b1cf650cea871172653504db22fde96",
+        "rank": 5,
+        "relevance_score": 0.25025025,
+        "is_relevant": false,
+        "characters": 483
+      }
+    ]
+  },
+  "Q017": {
+    "question": "I topped up somebody else’s phone by mistake. Will the money automatically come back?",
+    "relevant_chunk_ids": [
+      "ef58912f53380f7b0954e0fa550caebf721e9b4c04b4354a92dd8e7574d1fa36"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "ef58912f53380f7b0954e0fa550caebf721e9b4c04b4354a92dd8e7574d1fa36",
+        "rank": 1,
+        "relevance_score": 0.5002938,
+        "is_relevant": true,
+        "characters": 176
+      },
+      {
+        "chunk_id": "fbc40af7bf9306d1dc743a7cf68342c6c3ce12152503999d81db1e21c5fa078e",
+        "rank": 2,
+        "relevance_score": 0.17747603,
+        "is_relevant": false,
+        "characters": 288
+      },
+      {
+        "chunk_id": "13a911663c7f716d230d0befa52b78430b1cf650cea871172653504db22fde96",
+        "rank": 3,
+        "relevance_score": 0.15018106,
+        "is_relevant": false,
+        "characters": 483
+      },
+      {
+        "chunk_id": "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+        "rank": 4,
+        "relevance_score": 0.116378464,
+        "is_relevant": false,
+        "characters": 392
+      },
+      {
+        "chunk_id": "296afd979c451c89400cc38e1976778a3fbb019b446bea6dccb2ad3131eb7371",
+        "rank": 5,
+        "relevance_score": 0.037360176,
+        "is_relevant": false,
+        "characters": 497
+      }
+    ]
+  },
+  "Q018": {
+    "question": "Can my leftover prepaid internet allowance be turned into a refund?",
+    "relevant_chunk_ids": [
+      "6013ef072bed4caf0489c536cc66f70e8ce911450c9648d784153e3e8f716597",
+      "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+      "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+      "8a46900e228d30af3f06c569733f5e899b14f363577cfb332e9a41e1a24d2960",
+      "aee26f0966bf83ebf66eeb6ea15df309f30de61b02753805860dcd99584b0589",
+      "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "6013ef072bed4caf0489c536cc66f70e8ce911450c9648d784153e3e8f716597",
+        "rank": 1,
+        "relevance_score": 0.69899386,
+        "is_relevant": true,
+        "characters": 400
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 2,
+        "relevance_score": 0.693139,
+        "is_relevant": true,
+        "characters": 301
+      },
+      {
+        "chunk_id": "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+        "rank": 3,
+        "relevance_score": 0.6676237,
+        "is_relevant": true,
+        "characters": 549
+      },
+      {
+        "chunk_id": "8a46900e228d30af3f06c569733f5e899b14f363577cfb332e9a41e1a24d2960",
+        "rank": 4,
+        "relevance_score": 0.6562755,
+        "is_relevant": true,
+        "characters": 493
+      },
+      {
+        "chunk_id": "aee26f0966bf83ebf66eeb6ea15df309f30de61b02753805860dcd99584b0589",
+        "rank": 5,
+        "relevance_score": 0.64715016,
+        "is_relevant": true,
+        "characters": 434
+      }
+    ]
+  },
+  "Q019": {
+    "question": "Can I turn my promotional balance into cash?",
+    "relevant_chunk_ids": [
+      "6013ef072bed4caf0489c536cc66f70e8ce911450c9648d784153e3e8f716597",
+      "8a46900e228d30af3f06c569733f5e899b14f363577cfb332e9a41e1a24d2960",
+      "aee26f0966bf83ebf66eeb6ea15df309f30de61b02753805860dcd99584b0589"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "aee26f0966bf83ebf66eeb6ea15df309f30de61b02753805860dcd99584b0589",
+        "rank": 1,
+        "relevance_score": 0.78782517,
+        "is_relevant": true,
+        "characters": 434
+      },
+      {
+        "chunk_id": "6013ef072bed4caf0489c536cc66f70e8ce911450c9648d784153e3e8f716597",
+        "rank": 2,
+        "relevance_score": 0.7866727,
+        "is_relevant": true,
+        "characters": 400
+      },
+      {
+        "chunk_id": "8a46900e228d30af3f06c569733f5e899b14f363577cfb332e9a41e1a24d2960",
+        "rank": 3,
+        "relevance_score": 0.75377744,
+        "is_relevant": true,
+        "characters": 493
+      },
+      {
+        "chunk_id": "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035",
+        "rank": 4,
+        "relevance_score": 0.20695692,
+        "is_relevant": false,
+        "characters": 545
+      },
+      {
+        "chunk_id": "efcd93f04a157cbf05aa975a5762c810024eb8cbddb661e9c3b0762d0a999e5c",
+        "rank": 5,
+        "relevance_score": 0.09241469,
+        "is_relevant": false,
+        "characters": 531
+      }
+    ]
+  },
+  "Q020": {
+    "question": "I lost my handset. Can I keep my old number when replacing the SIM?",
+    "relevant_chunk_ids": [
+      "3f2f3426edaa4f73e0488f120b788ea48bf32b68f09ba1ea82bbc69769ec935b"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "3f2f3426edaa4f73e0488f120b788ea48bf32b68f09ba1ea82bbc69769ec935b",
+        "rank": 1,
+        "relevance_score": 0.8271136,
+        "is_relevant": true,
+        "characters": 467
+      },
+      {
+        "chunk_id": "c7f7d8f0d605348bc99ec39807e7ba3809b9470df741d431e878236e4cd04d1b",
+        "rank": 2,
+        "relevance_score": 0.1072859,
+        "is_relevant": false,
+        "characters": 503
+      },
+      {
+        "chunk_id": "03f5537cadcfe37acba7e91fdb9489a4f7447766ae4229432a0d665f7faf72db",
+        "rank": 3,
+        "relevance_score": 0.10091539,
+        "is_relevant": false,
+        "characters": 543
+      },
+      {
+        "chunk_id": "e3bcf5364797703156711f7784ef4637816c0378850c19b3a2253c46754f65bb",
+        "rank": 4,
+        "relevance_score": 0.097761676,
+        "is_relevant": false,
+        "characters": 514
+      },
+      {
+        "chunk_id": "702dfae0dbecace350318f2f4fae1aa8bbb147b21c9bef95e46a10538a904c4d",
+        "rank": 5,
+        "relevance_score": 0.043262396,
+        "is_relevant": false,
+        "characters": 483
+      }
+    ]
+  },
+  "Q021": {
+    "question": "Does unlimited calling at home cover calls to other countries?",
+    "relevant_chunk_ids": [
+      "6b82126fff855f2d6d5e5c2de0e15609a63201d6f6102a4c6796c36673e6f12f"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "6b82126fff855f2d6d5e5c2de0e15609a63201d6f6102a4c6796c36673e6f12f",
+        "rank": 1,
+        "relevance_score": 0.8224196,
+        "is_relevant": true,
+        "characters": 525
+      },
+      {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "rank": 2,
+        "relevance_score": 0.15262076,
+        "is_relevant": false,
+        "characters": 472
+      },
+      {
+        "chunk_id": "e896b78c56284c3f502b361b8cb15aee1069c158ea7ed75b3f10cf94ad2004a8",
+        "rank": 3,
+        "relevance_score": 0.14826308,
+        "is_relevant": false,
+        "characters": 510
+      },
+      {
+        "chunk_id": "6f8302eb7de783d0be373b50ff2e312e5daa402596152f18fdadaee540f30000",
+        "rank": 4,
+        "relevance_score": 0.1477505,
+        "is_relevant": false,
+        "characters": 535
+      },
+      {
+        "chunk_id": "51d24ca62d77eb0833b32f8a60b7c73af1ebde3aae39088077273891fbf9514f",
+        "rank": 5,
+        "relevance_score": 0.13075456,
+        "is_relevant": false,
+        "characters": 391
+      }
+    ]
+  },
+  "Q022": {
+    "question": "My fiber router is showing a red LOS indicator. What should I do?",
+    "relevant_chunk_ids": [
+      "004640be9a41bc94a0658e4dc3099b1c96fa3d7f8589d633f666839fabc348ff"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "004640be9a41bc94a0658e4dc3099b1c96fa3d7f8589d633f666839fabc348ff",
+        "rank": 1,
+        "relevance_score": 0.8161286,
+        "is_relevant": true,
+        "characters": 548
+      },
+      {
+        "chunk_id": "538f11ecd26f0f80fd77e3cfbe5099816756d50b718beb059561d780d3b66a8c",
+        "rank": 2,
+        "relevance_score": 0.028904524,
+        "is_relevant": false,
+        "characters": 189
+      },
+      {
+        "chunk_id": "a4d92d04627490ffbe6a6c0755dfb8bd05defdf4afa0c02f9964ae83a29b4bc8",
+        "rank": 3,
+        "relevance_score": 0.021387318,
+        "is_relevant": false,
+        "characters": 466
+      },
+      {
+        "chunk_id": "9329a2acc9e37382fe3f83705838e1f11fc62d77bcedec60f75c5e13129ce096",
+        "rank": 4,
+        "relevance_score": 0.015606957,
+        "is_relevant": false,
+        "characters": 545
+      },
+      {
+        "chunk_id": "39b0b4ee93a9171f41697d9eefd3ea843b249787ed487d9fee88b2695c8d7223",
+        "rank": 5,
+        "relevance_score": 0.00975068,
+        "is_relevant": false,
+        "characters": 530
+      }
+    ]
+  },
+  "Q023": {
+    "question": "Can the person I added as a secondary contact automatically authorize a refund?",
+    "relevant_chunk_ids": [
+      "4df4a0afd5914d2589bf7a211ec38039748affc147c554de912fd8720d513a84",
+      "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+      "8b8a63394d6cc9a8de301733403701a1f7628b448aff62920ac1e22faede8dac",
+      "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1",
+        "rank": 1,
+        "relevance_score": 0.78234416,
+        "is_relevant": true,
+        "characters": 536
+      },
+      {
+        "chunk_id": "4df4a0afd5914d2589bf7a211ec38039748affc147c554de912fd8720d513a84",
+        "rank": 2,
+        "relevance_score": 0.50358534,
+        "is_relevant": true,
+        "characters": 468
+      },
+      {
+        "chunk_id": "8b8a63394d6cc9a8de301733403701a1f7628b448aff62920ac1e22faede8dac",
+        "rank": 3,
+        "relevance_score": 0.27091792,
+        "is_relevant": true,
+        "characters": 283
+      },
+      {
+        "chunk_id": "d3fc13f1c122d657566ef862f820e88a0e26df03d32881b96c483164449fbf52",
+        "rank": 4,
+        "relevance_score": 0.09684405,
+        "is_relevant": false,
+        "characters": 406
+      },
+      {
+        "chunk_id": "86c7844d761717b79e03a9192890d3ecb97bef42973887681a725adc92040877",
+        "rank": 5,
+        "relevance_score": 0.089692585,
+        "is_relevant": false,
+        "characters": 514
+      }
+    ]
+  },
+  "Q024": {
+    "question": "My account creation request timed out. Should I create another account?",
+    "relevant_chunk_ids": [
+      "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+        "rank": 1,
+        "relevance_score": 0.7600162,
+        "is_relevant": true,
+        "characters": 537
+      },
+      {
+        "chunk_id": "3f2f3426edaa4f73e0488f120b788ea48bf32b68f09ba1ea82bbc69769ec935b",
+        "rank": 2,
+        "relevance_score": 0.18207274,
+        "is_relevant": false,
+        "characters": 467
+      },
+      {
+        "chunk_id": "2c1a6b469985ed8641d7ac631c3ad92eeb05a782fd52436d4fb630f169929691",
+        "rank": 3,
+        "relevance_score": 0.15803388,
+        "is_relevant": false,
+        "characters": 202
+      },
+      {
+        "chunk_id": "7a39f53c5e9e65c490e3ba815238e0cb70358af993e31a5313a403ca4be58c19",
+        "rank": 4,
+        "relevance_score": 0.14476523,
+        "is_relevant": false,
+        "characters": 293
+      },
+      {
+        "chunk_id": "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+        "rank": 5,
+        "relevance_score": 0.098566,
+        "is_relevant": false,
+        "characters": 550
+      }
+    ]
+  },
+  "Q025": {
+    "question": "Can I move the money and unused allowances from my old operator when porting?",
+    "relevant_chunk_ids": [
+      "c7f7d8f0d605348bc99ec39807e7ba3809b9470df741d431e878236e4cd04d1b"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "c7f7d8f0d605348bc99ec39807e7ba3809b9470df741d431e878236e4cd04d1b",
+        "rank": 1,
+        "relevance_score": 0.79262966,
+        "is_relevant": true,
+        "characters": 503
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 2,
+        "relevance_score": 0.12774386,
+        "is_relevant": false,
+        "characters": 301
+      },
+      {
+        "chunk_id": "6013ef072bed4caf0489c536cc66f70e8ce911450c9648d784153e3e8f716597",
+        "rank": 3,
+        "relevance_score": 0.11795397,
+        "is_relevant": false,
+        "characters": 400
+      },
+      {
+        "chunk_id": "8a46900e228d30af3f06c569733f5e899b14f363577cfb332e9a41e1a24d2960",
+        "rank": 4,
+        "relevance_score": 0.09467545,
+        "is_relevant": false,
+        "characters": 493
+      },
+      {
+        "chunk_id": "aee26f0966bf83ebf66eeb6ea15df309f30de61b02753805860dcd99584b0589",
+        "rank": 5,
+        "relevance_score": 0.0857977,
+        "is_relevant": false,
+        "characters": 434
+      }
+    ]
+  },
+  "Q026": {
+    "question": "What documents are required for business accounts and what happens if documents are missing?",
+    "relevant_chunk_ids": [
+      "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+      "e8d530884fbac1867e1a0e570f1eac12b0300312dd5cd60dd10062366e7d3525",
+      "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+      "66cb24fa3dc66b8f2258c63bb2c4b72b0adc9809053ab042152603bc4fa1c5d3",
+      "5e25d80b844f715fc6fa5840ac5c387d5bf5c0132e8711cace77f908f932f24e",
+      "029c448c00d8045122b7be5ede57f827b20db0e5e06362b70771fbde755e0278"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "e8d530884fbac1867e1a0e570f1eac12b0300312dd5cd60dd10062366e7d3525",
+        "rank": 1,
+        "relevance_score": 0.6578902,
+        "is_relevant": true,
+        "characters": 482
+      },
+      {
+        "chunk_id": "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+        "rank": 2,
+        "relevance_score": 0.63675576,
+        "is_relevant": true,
+        "characters": 550
+      },
+      {
+        "chunk_id": "66cb24fa3dc66b8f2258c63bb2c4b72b0adc9809053ab042152603bc4fa1c5d3",
+        "rank": 3,
+        "relevance_score": 0.6084116,
+        "is_relevant": true,
+        "characters": 500
+      },
+      {
+        "chunk_id": "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+        "rank": 4,
+        "relevance_score": 0.4118441,
+        "is_relevant": true,
+        "characters": 537
+      },
+      {
+        "chunk_id": "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1",
+        "rank": 5,
+        "relevance_score": 0.06874844,
+        "is_relevant": false,
+        "characters": 536
+      }
+    ]
+  },
+  "Q027": {
+    "question": "How do I create a customer profile and then create a postpaid account?",
+    "relevant_chunk_ids": [
+      "c233b009d16cba78f94a356b15248f6c0a45a24f4edd42106bb23fc148ee5139",
+      "61fa3119609332181f7b5facf2f7fc095c4c31d512eb6a8848ff3d0365aeaa51",
+      "7a39f53c5e9e65c490e3ba815238e0cb70358af993e31a5313a403ca4be58c19",
+      "5e25d80b844f715fc6fa5840ac5c387d5bf5c0132e8711cace77f908f932f24e",
+      "8b8a63394d6cc9a8de301733403701a1f7628b448aff62920ac1e22faede8dac"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "7a39f53c5e9e65c490e3ba815238e0cb70358af993e31a5313a403ca4be58c19",
+        "rank": 1,
+        "relevance_score": 0.5399922,
+        "is_relevant": true,
+        "characters": 293
+      },
+      {
+        "chunk_id": "c233b009d16cba78f94a356b15248f6c0a45a24f4edd42106bb23fc148ee5139",
+        "rank": 2,
+        "relevance_score": 0.3211395,
+        "is_relevant": true,
+        "characters": 498
+      },
+      {
+        "chunk_id": "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+        "rank": 3,
+        "relevance_score": 0.26874122,
+        "is_relevant": false,
+        "characters": 537
+      },
+      {
+        "chunk_id": "702dfae0dbecace350318f2f4fae1aa8bbb147b21c9bef95e46a10538a904c4d",
+        "rank": 4,
+        "relevance_score": 0.24934855,
+        "is_relevant": false,
+        "characters": 483
+      },
+      {
+        "chunk_id": "c3486df5bbd9becba7933054536eacfa9dc702f30cdb0b21183f6cb182ca4035",
+        "rank": 5,
+        "relevance_score": 0.24874967,
+        "is_relevant": false,
+        "characters": 425
+      }
+    ]
+  },
+  "Q028": {
+    "question": "How do I investigate an incorrect invoice and which case category should I use?",
+    "relevant_chunk_ids": [
+      "bdea2cc043b42e75ae930675af67c5ab33531b83f388afdb709c1bde56b6c28c",
+      "1e2284656e8a91e886982dc5db5fa24306d0071628424b799a76b1667441b3d3",
+      "d65a732a833c52e88ce226d9df9848d7adb0ecf7bd2cc2c6c64999397ea36f64",
+      "e57550f7ef3a6195f40af4768a47a11c0b23d96de6a32986a8ce29a6997b92ed",
+      "f01e75664e2b8e54f6b6a60a2b18f5d95a10258c3d2439ae4ec90581e30217bd"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "bdea2cc043b42e75ae930675af67c5ab33531b83f388afdb709c1bde56b6c28c",
+        "rank": 1,
+        "relevance_score": 0.7046668,
+        "is_relevant": true,
+        "characters": 500
+      },
+      {
+        "chunk_id": "1e2284656e8a91e886982dc5db5fa24306d0071628424b799a76b1667441b3d3",
+        "rank": 2,
+        "relevance_score": 0.5996905,
+        "is_relevant": true,
+        "characters": 547
+      },
+      {
+        "chunk_id": "d65a732a833c52e88ce226d9df9848d7adb0ecf7bd2cc2c6c64999397ea36f64",
+        "rank": 3,
+        "relevance_score": 0.4827929,
+        "is_relevant": true,
+        "characters": 462
+      },
+      {
+        "chunk_id": "e57550f7ef3a6195f40af4768a47a11c0b23d96de6a32986a8ce29a6997b92ed",
+        "rank": 4,
+        "relevance_score": 0.4261687,
+        "is_relevant": true,
+        "characters": 223
+      },
+      {
+        "chunk_id": "fbc40af7bf9306d1dc743a7cf68342c6c3ce12152503999d81db1e21c5fa078e",
+        "rank": 5,
+        "relevance_score": 0.38266352,
+        "is_relevant": false,
+        "characters": 288
+      }
+    ]
+  },
+  "Q029": {
+    "question": "What is the failed recharge investigation timeline and the approved refund timeline?",
+    "relevant_chunk_ids": [
+      "13a911663c7f716d230d0befa52b78430b1cf650cea871172653504db22fde96",
+      "d3fc13f1c122d657566ef862f820e88a0e26df03d32881b96c483164449fbf52",
+      "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+      "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+      "8a46900e228d30af3f06c569733f5e899b14f363577cfb332e9a41e1a24d2960",
+      "fbc40af7bf9306d1dc743a7cf68342c6c3ce12152503999d81db1e21c5fa078e",
+      "68d0db56a386337b1325838dd64760063b8f1ca307047125e2638776542fdbec",
+      "aee26f0966bf83ebf66eeb6ea15df309f30de61b02753805860dcd99584b0589"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "fbc40af7bf9306d1dc743a7cf68342c6c3ce12152503999d81db1e21c5fa078e",
+        "rank": 1,
+        "relevance_score": 0.80329025,
+        "is_relevant": true,
+        "characters": 288
+      },
+      {
+        "chunk_id": "68d0db56a386337b1325838dd64760063b8f1ca307047125e2638776542fdbec",
+        "rank": 2,
+        "relevance_score": 0.6251438,
+        "is_relevant": true,
+        "characters": 217
+      },
+      {
+        "chunk_id": "13a911663c7f716d230d0befa52b78430b1cf650cea871172653504db22fde96",
+        "rank": 3,
+        "relevance_score": 0.49536967,
+        "is_relevant": true,
+        "characters": 483
+      },
+      {
+        "chunk_id": "d3fc13f1c122d657566ef862f820e88a0e26df03d32881b96c483164449fbf52",
+        "rank": 4,
+        "relevance_score": 0.42948535,
+        "is_relevant": true,
+        "characters": 406
+      },
+      {
+        "chunk_id": "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+        "rank": 5,
+        "relevance_score": 0.3427526,
+        "is_relevant": true,
+        "characters": 392
+      }
+    ]
+  },
+  "Q030": {
+    "question": "Compare the response targets for P1, P2 and P3 cases. Are they resolution guarantees?",
+    "relevant_chunk_ids": [
+      "a4d92d04627490ffbe6a6c0755dfb8bd05defdf4afa0c02f9964ae83a29b4bc8",
+      "3729418bdd1d134ae0dfcd2a4a449747b700bd0820046e22046559d577c1b55c",
+      "423f2a77c862d1896135e2c910cae98c8c42dbd47d6a7040c71d96f41fadcf5b",
+      "37233d894d11bfcc09b242f535427411b273a4497275e664397db5a97a888bf8"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "423f2a77c862d1896135e2c910cae98c8c42dbd47d6a7040c71d96f41fadcf5b",
+        "rank": 1,
+        "relevance_score": 0.83844024,
+        "is_relevant": true,
+        "characters": 548
+      },
+      {
+        "chunk_id": "a4d92d04627490ffbe6a6c0755dfb8bd05defdf4afa0c02f9964ae83a29b4bc8",
+        "rank": 2,
+        "relevance_score": 0.66504073,
+        "is_relevant": true,
+        "characters": 466
+      },
+      {
+        "chunk_id": "3729418bdd1d134ae0dfcd2a4a449747b700bd0820046e22046559d577c1b55c",
+        "rank": 3,
+        "relevance_score": 0.6017541,
+        "is_relevant": true,
+        "characters": 524
+      },
+      {
+        "chunk_id": "37233d894d11bfcc09b242f535427411b273a4497275e664397db5a97a888bf8",
+        "rank": 4,
+        "relevance_score": 0.5461195,
+        "is_relevant": true,
+        "characters": 179
+      },
+      {
+        "chunk_id": "538f11ecd26f0f80fd77e3cfbe5099816756d50b718beb059561d780d3b66a8c",
+        "rank": 5,
+        "relevance_score": 0.35243332,
+        "is_relevant": false,
+        "characters": 189
+      }
+    ]
+  },
+  "Q031": {
+    "question": "How do postpaid upgrades and downgrades differ, and what is the prorated cost of ten days of POST599 in a 30-day cycle?",
+    "relevant_chunk_ids": [
+      "b3932e4c248a97c8084a10195d72b3c1cb1f5c9eedf738aa0250fc41a1781391",
+      "471cf657aa93ed76451f4bc87c96550fb92f561155388f78de25a4252eaa8c83",
+      "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1",
+      "3130dd8488047f985e5f559ac5e8e80697de191a506819d4f3d6c636ab0b468d",
+      "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "471cf657aa93ed76451f4bc87c96550fb92f561155388f78de25a4252eaa8c83",
+        "rank": 1,
+        "relevance_score": 0.6845802,
+        "is_relevant": true,
+        "characters": 191
+      },
+      {
+        "chunk_id": "b3932e4c248a97c8084a10195d72b3c1cb1f5c9eedf738aa0250fc41a1781391",
+        "rank": 2,
+        "relevance_score": 0.61491865,
+        "is_relevant": true,
+        "characters": 514
+      },
+      {
+        "chunk_id": "3130dd8488047f985e5f559ac5e8e80697de191a506819d4f3d6c636ab0b468d",
+        "rank": 3,
+        "relevance_score": 0.474321,
+        "is_relevant": true,
+        "characters": 245
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 4,
+        "relevance_score": 0.44323775,
+        "is_relevant": true,
+        "characters": 301
+      },
+      {
+        "chunk_id": "6f8302eb7de783d0be373b50ff2e312e5daa402596152f18fdadaee540f30000",
+        "rank": 5,
+        "relevance_score": 0.3133899,
+        "is_relevant": false,
+        "characters": 535
+      }
+    ]
+  },
+  "Q032": {
+    "question": "How do I cancel broadband and what happens to equipment and final charges?",
+    "relevant_chunk_ids": [
+      "e34c9782fa359c252f0fa6a04cb0a3b564fb6500983048b0ecc19d60b6e43725",
+      "03f5537cadcfe37acba7e91fdb9489a4f7447766ae4229432a0d665f7faf72db",
+      "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "e34c9782fa359c252f0fa6a04cb0a3b564fb6500983048b0ecc19d60b6e43725",
+        "rank": 1,
+        "relevance_score": 0.82083726,
+        "is_relevant": true,
+        "characters": 481
+      },
+      {
+        "chunk_id": "03f5537cadcfe37acba7e91fdb9489a4f7447766ae4229432a0d665f7faf72db",
+        "rank": 2,
+        "relevance_score": 0.6371987,
+        "is_relevant": true,
+        "characters": 543
+      },
+      {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "rank": 3,
+        "relevance_score": 0.45814133,
+        "is_relevant": true,
+        "characters": 301
+      },
+      {
+        "chunk_id": "39b0b4ee93a9171f41697d9eefd3ea843b249787ed487d9fee88b2695c8d7223",
+        "rank": 4,
+        "relevance_score": 0.21885794,
+        "is_relevant": false,
+        "characters": 530
+      },
+      {
+        "chunk_id": "329ed6911e3bfc2af8246f42b7dd33a1e89acd0cac7d51332e7aef0e2da2296e",
+        "rank": 5,
+        "relevance_score": 0.117493324,
+        "is_relevant": false,
+        "characters": 545
+      }
+    ]
+  },
+  "Q033": {
+    "question": "What does IR799 include, when does it activate, and how do I check whether a destination is covered?",
+    "relevant_chunk_ids": [
+      "f97625e9a13ddc61ae614b62fd85a7f7aa14fe0fe8c445d8f300ab7acaeb3864",
+      "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035",
+      "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "f97625e9a13ddc61ae614b62fd85a7f7aa14fe0fe8c445d8f300ab7acaeb3864",
+        "rank": 1,
+        "relevance_score": 0.81363726,
+        "is_relevant": true,
+        "characters": 482
+      },
+      {
+        "chunk_id": "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035",
+        "rank": 2,
+        "relevance_score": 0.7119338,
+        "is_relevant": true,
+        "characters": 545
+      },
+      {
+        "chunk_id": "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7",
+        "rank": 3,
+        "relevance_score": 0.45821103,
+        "is_relevant": true,
+        "characters": 235
+      },
+      {
+        "chunk_id": "e896b78c56284c3f502b361b8cb15aee1069c158ea7ed75b3f10cf94ad2004a8",
+        "rank": 4,
+        "relevance_score": 0.13419291,
+        "is_relevant": false,
+        "characters": 510
+      },
+      {
+        "chunk_id": "4c5e0efa94cfb184ec5bf4047f390efbd5fe81d11fd6b8902431b40255da83c9",
+        "rank": 5,
+        "relevance_score": 0.11352284,
+        "is_relevant": false,
+        "characters": 536
+      }
+    ]
+  },
+  "Q034": {
+    "question": "How do I attach a contact and does that grant billing authority?",
+    "relevant_chunk_ids": [
+      "8b8a63394d6cc9a8de301733403701a1f7628b448aff62920ac1e22faede8dac",
+      "4df4a0afd5914d2589bf7a211ec38039748affc147c554de912fd8720d513a84",
+      "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+      "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "8b8a63394d6cc9a8de301733403701a1f7628b448aff62920ac1e22faede8dac",
+        "rank": 1,
+        "relevance_score": 0.79842216,
+        "is_relevant": true,
+        "characters": 283
+      },
+      {
+        "chunk_id": "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1",
+        "rank": 2,
+        "relevance_score": 0.75723034,
+        "is_relevant": true,
+        "characters": 536
+      },
+      {
+        "chunk_id": "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+        "rank": 3,
+        "relevance_score": 0.7326171,
+        "is_relevant": true,
+        "characters": 550
+      },
+      {
+        "chunk_id": "4df4a0afd5914d2589bf7a211ec38039748affc147c554de912fd8720d513a84",
+        "rank": 4,
+        "relevance_score": 0.58114845,
+        "is_relevant": true,
+        "characters": 468
+      },
+      {
+        "chunk_id": "c233b009d16cba78f94a356b15248f6c0a45a24f4edd42106bb23fc148ee5139",
+        "rank": 5,
+        "relevance_score": 0.42941603,
+        "is_relevant": false,
+        "characters": 498
+      }
+    ]
+  },
+  "Q035": {
+    "question": "What checks are required to activate a SIM and when can it be marked active?",
+    "relevant_chunk_ids": [
+      "e3bcf5364797703156711f7784ef4637816c0378850c19b3a2253c46754f65bb",
+      "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+      "5e25d80b844f715fc6fa5840ac5c387d5bf5c0132e8711cace77f908f932f24e",
+      "702dfae0dbecace350318f2f4fae1aa8bbb147b21c9bef95e46a10538a904c4d",
+      "c3486df5bbd9becba7933054536eacfa9dc702f30cdb0b21183f6cb182ca4035"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "702dfae0dbecace350318f2f4fae1aa8bbb147b21c9bef95e46a10538a904c4d",
+        "rank": 1,
+        "relevance_score": 0.7669034,
+        "is_relevant": true,
+        "characters": 483
+      },
+      {
+        "chunk_id": "e3bcf5364797703156711f7784ef4637816c0378850c19b3a2253c46754f65bb",
+        "rank": 2,
+        "relevance_score": 0.7433509,
+        "is_relevant": true,
+        "characters": 514
+      },
+      {
+        "chunk_id": "c3486df5bbd9becba7933054536eacfa9dc702f30cdb0b21183f6cb182ca4035",
+        "rank": 3,
+        "relevance_score": 0.73931175,
+        "is_relevant": true,
+        "characters": 425
+      },
+      {
+        "chunk_id": "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+        "rank": 4,
+        "relevance_score": 0.19553314,
+        "is_relevant": true,
+        "characters": 537
+      },
+      {
+        "chunk_id": "3f2f3426edaa4f73e0488f120b788ea48bf32b68f09ba1ea82bbc69769ec935b",
+        "rank": 5,
+        "relevance_score": 0.18595205,
+        "is_relevant": false,
+        "characters": 467
+      }
+    ]
+  },
+  "Q036": {
+    "question": "What is the data allowance for POST599?",
+    "relevant_chunk_ids": [
+      "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+      "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+      "6f8302eb7de783d0be373b50ff2e312e5daa402596152f18fdadaee540f30000",
+      "648aca36b1b4969f106549326f9dd67adab7f128be0c4e894882531274c7299b",
+      "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7",
+        "rank": 1,
+        "relevance_score": 0.7968913,
+        "is_relevant": true,
+        "characters": 235
+      },
+      {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "rank": 2,
+        "relevance_score": 0.7925219,
+        "is_relevant": true,
+        "characters": 472
+      },
+      {
+        "chunk_id": "648aca36b1b4969f106549326f9dd67adab7f128be0c4e894882531274c7299b",
+        "rank": 3,
+        "relevance_score": 0.7588798,
+        "is_relevant": true,
+        "characters": 128
+      },
+      {
+        "chunk_id": "471cf657aa93ed76451f4bc87c96550fb92f561155388f78de25a4252eaa8c83",
+        "rank": 4,
+        "relevance_score": 0.40700766,
+        "is_relevant": false,
+        "characters": 191
+      },
+      {
+        "chunk_id": "51a724fe7d5c4f4b8b01ce55514f1113414412a15042a996c092be3badc5eee4",
+        "rank": 5,
+        "relevance_score": 0.40168992,
+        "is_relevant": false,
+        "characters": 176
+      }
+    ]
+  },
+  "Q037": {
+    "question": "What are the price, data allowance and expiry of BOOST49?",
+    "relevant_chunk_ids": [
+      "fecaddfe55676e0fe62d3efb83a0c2edf2aec02a3261682243dce90d568c126a"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "fecaddfe55676e0fe62d3efb83a0c2edf2aec02a3261682243dce90d568c126a",
+        "rank": 1,
+        "relevance_score": 0.75592184,
+        "is_relevant": true,
+        "characters": 539
+      },
+      {
+        "chunk_id": "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7",
+        "rank": 2,
+        "relevance_score": 0.19651562,
+        "is_relevant": false,
+        "characters": 235
+      },
+      {
+        "chunk_id": "0b1fdbccc1401ead60de7ef64d31c228dd220a295d055c5dcf281edd67a22364",
+        "rank": 3,
+        "relevance_score": 0.16118601,
+        "is_relevant": false,
+        "characters": 457
+      },
+      {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "rank": 4,
+        "relevance_score": 0.10826898,
+        "is_relevant": false,
+        "characters": 472
+      },
+      {
+        "chunk_id": "51a724fe7d5c4f4b8b01ce55514f1113414412a15042a996c092be3badc5eee4",
+        "rank": 5,
+        "relevance_score": 0.08951595,
+        "is_relevant": false,
+        "characters": 176
+      }
+    ]
+  },
+  "Q038": {
+    "question": "What is WELCOME50 and can it be combined with other offers?",
+    "relevant_chunk_ids": [
+      "efcd93f04a157cbf05aa975a5762c810024eb8cbddb661e9c3b0762d0a999e5c",
+      "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "efcd93f04a157cbf05aa975a5762c810024eb8cbddb661e9c3b0762d0a999e5c",
+        "rank": 1,
+        "relevance_score": 0.8367232,
+        "is_relevant": true,
+        "characters": 531
+      },
+      {
+        "chunk_id": "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035",
+        "rank": 2,
+        "relevance_score": 0.82804674,
+        "is_relevant": true,
+        "characters": 545
+      },
+      {
+        "chunk_id": "77bba9b3f41bdb6e180913933dad4ba480de90cd220cf55a4e45992b983c899a",
+        "rank": 3,
+        "relevance_score": 0.044875834,
+        "is_relevant": false,
+        "characters": 137
+      },
+      {
+        "chunk_id": "6f8302eb7de783d0be373b50ff2e312e5daa402596152f18fdadaee540f30000",
+        "rank": 4,
+        "relevance_score": 0.03571048,
+        "is_relevant": false,
+        "characters": 535
+      },
+      {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "rank": 5,
+        "relevance_score": 0.029395964,
+        "is_relevant": false,
+        "characters": 472
+      }
+    ]
+  },
+  "Q039": {
+    "question": "What does FIB499 offer and what does it cost?",
+    "relevant_chunk_ids": [
+      "004640be9a41bc94a0658e4dc3099b1c96fa3d7f8589d633f666839fabc348ff",
+      "430ed353d6280dbed8e20f18c787b2e5bb1fb9853522d6ec70f7f34e6c5e480c",
+      "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035",
+      "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035",
+        "rank": 1,
+        "relevance_score": 0.8221651,
+        "is_relevant": true,
+        "characters": 545
+      },
+      {
+        "chunk_id": "430ed353d6280dbed8e20f18c787b2e5bb1fb9853522d6ec70f7f34e6c5e480c",
+        "rank": 2,
+        "relevance_score": 0.8125752,
+        "is_relevant": true,
+        "characters": 468
+      },
+      {
+        "chunk_id": "004640be9a41bc94a0658e4dc3099b1c96fa3d7f8589d633f666839fabc348ff",
+        "rank": 3,
+        "relevance_score": 0.80222255,
+        "is_relevant": true,
+        "characters": 548
+      },
+      {
+        "chunk_id": "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7",
+        "rank": 4,
+        "relevance_score": 0.76344365,
+        "is_relevant": true,
+        "characters": 235
+      },
+      {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "rank": 5,
+        "relevance_score": 0.12755077,
+        "is_relevant": false,
+        "characters": 472
+      }
+    ]
+  },
+  "Q040": {
+    "question": "What does KYC_FAIL represent?",
+    "relevant_chunk_ids": [
+      "e57550f7ef3a6195f40af4768a47a11c0b23d96de6a32986a8ce29a6997b92ed"
+    ],
+    "chunks": [
+      {
+        "chunk_id": "e57550f7ef3a6195f40af4768a47a11c0b23d96de6a32986a8ce29a6997b92ed",
+        "rank": 1,
+        "relevance_score": 0.81052524,
+        "is_relevant": true,
+        "characters": 223
+      },
+      {
+        "chunk_id": "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+        "rank": 2,
+        "relevance_score": 0.26496074,
+        "is_relevant": false,
+        "characters": 537
+      },
+      {
+        "chunk_id": "029c448c00d8045122b7be5ede57f827b20db0e5e06362b70771fbde755e0278",
+        "rank": 3,
+        "relevance_score": 0.24666509,
+        "is_relevant": false,
+        "characters": 133
+      },
+      {
+        "chunk_id": "5e25d80b844f715fc6fa5840ac5c387d5bf5c0132e8711cace77f908f932f24e",
+        "rank": 4,
+        "relevance_score": 0.1263849,
+        "is_relevant": false,
+        "characters": 518
+      },
+      {
+        "chunk_id": "68d0db56a386337b1325838dd64760063b8f1ca307047125e2638776542fdbec",
+        "rank": 5,
+        "relevance_score": 0.11345556,
+        "is_relevant": false,
+        "characters": 217
+      }
+    ]
+  }
+}

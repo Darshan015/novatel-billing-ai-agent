@@ -1,0 +1,11 @@
+id,category,question,query_embedding_latency_ms,vector_search_latency_ms,keyword_search_latency_ms,rrf_latency_ms,hybrid_retrieval_latency_ms,reranking_latency_ms,generation_latency_ms,total_latency_ms
+Q001,direct,How long does an approved refund take?,305.11,204.55,112.87,0.11,514.28,486.29,1192.03,2195.12
+Q005,direct,What is the initial response SLA for a P1 incident?,319.16,226.97,118.48,0.08,552.07,498.27,1343.83,2397.27
+Q009,direct,What is the NovaTel mobile APN?,324.06,207.18,121.08,0.08,535.57,483.74,1205.03,2227.09
+Q016,paraphrase,My bank account was charged twice. What should I provide for review?,298.63,245.38,119.5,0.13,550.07,513.4,1154.55,2221.44
+Q022,paraphrase,My fiber router is showing a red LOS indicator. What should I do?,292.45,262.91,112.32,0.15,561.79,526.8,1562.65,2653.56
+Q027,multi_context,How do I create a customer profile and then create a postpaid account?,296.99,246.98,143.56,0.12,547.25,525.3,2848.89,3923.48
+Q032,multi_context,How do I cancel broadband and what happens to equipment and final charges?,338.36,217.08,136.47,0.1,557.7,513.72,1704.6,2777.88
+Q037,exact_identifier,"What are the price, data allowance and expiry of BOOST49?",333.0,458.33,115.97,0.1,796.51,571.01,1070.37,2439.58
+Q042,unsupported,What is the monthly data allowance for POST999?,293.62,193.44,124.68,0.08,491.11,487.35,944.09,1924.72
+Q050,live_data,What is the current status of my complaint CASE12345?,295.19,201.93,138.35,0.26,502.0,530.92,4023.09,5058.87

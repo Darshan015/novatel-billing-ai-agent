@@ -1,0 +1,15 @@
+-r requirements.txt
+langchain-community==0.4.2
+langchain-anthropic==1.7.13
+langchain-text-splitters==1.2.0
+pypdf==7.2.0
+pgvector==0.3.6
+supabase==2.34.1
+alembic==1.20.1
+pydantic-settings==2.16.3
+pytest==9.2.0
+pytest-asyncio==1.5.0
+httpx==0.28.1
+ragas==0.4.4
+pandas==3.1.2
+truststore==0.10.5

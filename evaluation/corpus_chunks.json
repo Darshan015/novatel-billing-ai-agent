@@ -1,0 +1,548 @@
+[
+    {
+        "chunk_id": "716d0703dc8fdf4a9f90f8f720f1fd92c9b756eb0df135d04cc66635742a1078",
+        "source": "09_Mobile_Plans_and_Data.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 1\nChoosing a mobile plan\nWhich plan is best for light usage?\nPRE199 includes 1 GB per day, unlimited domestic calls and 100 SMS per day for INR\n199 over 28 days. PRE299 costs INR 299 and doubles the daily data to 2 GB.\nWhich monthly plan gives more data?\nPOST399 offers 40 GB per month for INR 399 before tax; POST599 offers 75 GB for INR\n599 before tax. Neither rolls unused data into the next month.\nCan I share my allowance?"
+    },
+    {
+        "chunk_id": "51a724fe7d5c4f4b8b01ce55514f1113414412a15042a996c092be3badc5eee4",
+        "source": "09_Mobile_Plans_and_Data.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "599 before tax. Neither rolls unused data into the next month.\nCan I share my allowance?\nThe base plans are individual subscriptions. A shared family allowance is not included."
+    },
+    {
+        "chunk_id": "fecaddfe55676e0fe62d3efb83a0c2edf2aec02a3261682243dce90d568c126a",
+        "source": "09_Mobile_Plans_and_Data.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 2\nData boosters and limits\nMy daily data is exhausted. What can I do?\nBOOST19 adds 1 GB for INR 19 until midnight local time. BOOST49 adds 3 GB for INR 49\nuntil the earlier of seven days or base plan expiry. An active prepaid base plan is required.\nDoes a booster extend validity?\nNo. A booster adds data only. Daily allowances reset at midnight local time.\nWhy is my internet slow after using my allowance?\nPrepaid base-plan speed is reduced to 64 kbps after the daily quota unless an eligible"
+    },
+    {
+        "chunk_id": "741af99ef85c4d9e26c55c3ef61da2dc358a549d39678564b32cbb48ab1ed107",
+        "source": "09_Mobile_Plans_and_Data.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "Prepaid base-plan speed is reduced to 64 kbps after the daily quota unless an eligible\nbooster is active."
+    },
+    {
+        "chunk_id": "0b1fdbccc1401ead60de7ef64d31c228dd220a295d055c5dcf281edd67a22364",
+        "source": "09_Mobile_Plans_and_Data.pdf",
+        "page": 3,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 3\nValidity and renewals\nDoes 28 days mean one month?\nNo. A 28-day plan expires 28 days after activation, not on the same date next month.\nCan I recharge before expiry?\nEligible same-plan prepaid recharges queue until the current base plan expires. Boosters\nactivate immediately.\nHow much data do I have left?\nAuthenticate and retrieve the live usage counter. Catalogue allowances cannot establish\nremaining data."
+    },
+    {
+        "chunk_id": "efcd93f04a157cbf05aa975a5762c810024eb8cbddb661e9c3b0762d0a999e5c",
+        "source": "09_Mobile_Plans_and_Data.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 4\nOffers and eligibility\nCan I combine welcome discounts?\nWELCOME50 provides INR 50 non-refundable credit after the first paid postpaid invoice,\nonce per customer. Offers cannot be combined.\nIs 5G included?\nPRE299 and POST599 permit 5G access on compatible devices in covered areas. Usage\ncounts against the normal allowance.\nWhy is my friend seeing a different offer?\nTargeted offers depend on eligibility and campaign dates. Check the live offer catalogue\nbefore promising a discount."
+    },
+    {
+        "chunk_id": "b3932e4c248a97c8084a10195d72b3c1cb1f5c9eedf738aa0250fc41a1781391",
+        "source": "10_Bill_Investigation.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 1\nUnderstanding invoice charges\nWhy is my first bill higher?\nThe first invoice may include prorated recurring charges, the next billed period if\napplicable, one-time activation charges and tax. Retrieve the itemized invoice to identify\nactual charges.\nWhat is proration?\nA monthly fee is apportioned to the days of service in the billing period. For a 30-day cycle,\n10 days of POST599 costs approximately INR 199.67 before tax.\nWhy did my bill increase after upgrading?"
+    },
+    {
+        "chunk_id": "471cf657aa93ed76451f4bc87c96550fb92f561155388f78de25a4252eaa8c83",
+        "source": "10_Bill_Investigation.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "10 days of POST599 costs approximately INR 199.67 before tax.\nWhy did my bill increase after upgrading?\nPostpaid upgrades apply immediately with prorated charges; downgrades apply next\ncycle."
+    },
+    {
+        "chunk_id": "4c5e0efa94cfb184ec5bf4047f390efbd5fe81d11fd6b8902431b40255da83c9",
+        "source": "10_Bill_Investigation.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 2\nUnexpected charges\nWhy was I charged after travelling?\nRoaming usage outside a valid pack or eligible destination may be billed separately.\nCheck usage records, destination, timestamps and pack activation.\nWhat is a value-added service charge?\nAn optional subscription charge. Retrieve consent and activation records; open BILL_ERR\nif the customer disputes authorization.\nWhy did I receive a late fee?\nINR 50 may be applied once per overdue invoice after the five-day grace period. Payment"
+    },
+    {
+        "chunk_id": "77bba9b3f41bdb6e180913933dad4ba480de90cd220cf55a4e45992b983c899a",
+        "source": "10_Bill_Investigation.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "INR 50 may be applied once per overdue invoice after the five-day grace period. Payment\nis due 15 calendar days after invoice generation."
+    },
+    {
+        "chunk_id": "296afd979c451c89400cc38e1976778a3fbb019b446bea6dccb2ad3131eb7371",
+        "source": "10_Bill_Investigation.pdf",
+        "page": 3,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 3\nPayment reconciliation\nI paid but my bill still shows unpaid.\nOnline payments normally post within 30 minutes; retail payments may take 24 hours.\nCheck the transaction reference and ledger before opening a case.\nMy bank debited me twice.\nCheck both payment references. Confirmed duplicates qualify for DUP_PAY review under\nREF policy.\nCan I stop paying a disputed bill?\nDisputed charges remain payable unless a supervisor authorizes a temporary hold."
+    },
+    {
+        "chunk_id": "bdea2cc043b42e75ae930675af67c5ab33531b83f388afdb709c1bde56b6c28c",
+        "source": "10_Bill_Investigation.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 4\nInvoice investigation workflow\nHow do I investigate an incorrect invoice?\nVerify ownership, retrieve invoice lines, compare subscribed plan and effective dates,\ninspect usage and adjustments, then explain the discrepancy. Create BILL_ERR if\nunresolved.\nCan I get an invoice copy?\nRetrieve the requested invoice through the authenticated billing service and deliver it\nthrough an approved channel.\nCan the chatbot tell my current balance from this guide?"
+    },
+    {
+        "chunk_id": "08c65f3014293f089a58271a93b19a3f2e59b4696c22c2c1edfde0fe92611fbc",
+        "source": "10_Bill_Investigation.pdf",
+        "page": 4,
+        "chunk_index": 1,
+        "content": "through an approved channel.\nCan the chatbot tell my current balance from this guide?\nNo. Retrieve current balance and pending payment status from live billing tools."
+    },
+    {
+        "chunk_id": "13a911663c7f716d230d0befa52b78430b1cf650cea871172653504db22fde96",
+        "source": "11_Recharge_and_Refund_Support.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 1\nRecharge troubleshooting\nMoney was deducted but recharge failed.\nCheck payment and recharge references. Do not ask the customer to pay again until the\ntransaction state is known. A successful debit with failed recharge qualifies for review;\ninvestigation takes up to 48 hours.\nRecharge shows pending.\nCheck provisioning and payment status. Do not treat pending as failed or successful\nwithout confirmation.\nI recharged the wrong number."
+    },
+    {
+        "chunk_id": "ef58912f53380f7b0954e0fa550caebf721e9b4c04b4354a92dd8e7574d1fa36",
+        "source": "11_Recharge_and_Refund_Support.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "without confirmation.\nI recharged the wrong number.\nCompleted recharges to an incorrect number are not automatically reversible. Escalate for\nreview without promising a refund."
+    },
+    {
+        "chunk_id": "6013ef072bed4caf0489c536cc66f70e8ce911450c9648d784153e3e8f716597",
+        "source": "11_Recharge_and_Refund_Support.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 2\nRefund eligibility\nCan I refund unused data?\nNo. Unused prepaid allowances and voluntary cancellations are not refundable.\nCan I withdraw promotional credit?\nNo. Promotional credits cannot be converted to cash.\nWhat is the difference between refund and adjustment?\nA refund returns money to the original payment method. An adjustment is a ledger credit."
+    },
+    {
+        "chunk_id": "d3fc13f1c122d657566ef862f820e88a0e26df03d32881b96c483164449fbf52",
+        "source": "11_Recharge_and_Refund_Support.pdf",
+        "page": 3,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 3\nRefund timelines and approval\nWhen will I receive my refund?\nApproved refunds return to the original payment method within 5-7 business days.\nWho approves a refund of INR 500?\nA supervisor approves amounts up to INR 500; finance approves amounts above INR 500.\nWhat if my original card is closed?\nEscalate to finance. Do not request a new card number in chat."
+    },
+    {
+        "chunk_id": "5f90ff6d17a40dfca4f49897e71bcbdd395fb9f7a05747f50be5fb2aef39f637",
+        "source": "11_Recharge_and_Refund_Support.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 4\nInvestigation and tracking\nHow do I track a refund?\nAuthenticate, retrieve the REF case and payment status, and report the actual state. Do\nnot infer approval from case creation.\nWhat evidence is required?\nInvoice ID where applicable, payment reference, original payment method type and\nverified ownership.\nCan I submit another refund request?\nSearch existing refund records first. Avoid duplicate requests for the same payment."
+    },
+    {
+        "chunk_id": "64993d32579f65eb84fda0492f838f8caf61b16ccb2fa9539541ddebfe4c7599",
+        "source": "12_Network_and_Internet_Troubleshooting.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 1\nMobile data not working\nMy mobile internet stopped working.\nCheck active plan, remaining allowance, mobile data setting, airplane mode and correct\nSIM selection. Restart the device. If unresolved, check local outage and provisioning\nstatus.\nWhat APN should I use?\nThe fictional NovaTel APN is internet.novatel.example. Use automatic carrier settings\nwhere available.\nWhy does data work but calls fail?\nCheck voice service provisioning, device compatibility and coverage; test another location\nif safe."
+    },
+    {
+        "chunk_id": "9329a2acc9e37382fe3f83705838e1f11fc62d77bcedec60f75c5e13129ce096",
+        "source": "12_Network_and_Internet_Troubleshooting.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 2\nSlow internet and coverage\nWhy is my 5G slow?\nSpeed depends on coverage, congestion, device capability and allowance. Check whether\nthe device is actually connected to 5G and whether throttling applies.\nWhy is coverage poor indoors?\nBuilding materials and distance from the cell site can reduce signal. Compare outdoor\nsignal and check outage status.\nIs there an outage in my area?\nUse the live outage tool with the customer-provided service location; static documentation\ncannot confirm an outage."
+    },
+    {
+        "chunk_id": "004640be9a41bc94a0658e4dc3099b1c96fa3d7f8589d633f666839fabc348ff",
+        "source": "12_Network_and_Internet_Troubleshooting.pdf",
+        "page": 3,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 3\nBroadband troubleshooting\nMy router has a red LOS light.\nCheck that the fiber cable is not visibly damaged or disconnected. Do not bend or look into\nfiber connectors. Restart the router once and report persistent LOS to support.\nWi-Fi is slow in another room.\nTest near the router and compare wired performance if possible. Interference and distance\ncan reduce Wi-Fi speed.\nWhat speed does FIB499 provide?\nUp to 100 Mbps unlimited broadband for INR 499 per month before tax, subject to\nserviceability."
+    },
+    {
+        "chunk_id": "a4d92d04627490ffbe6a6c0755dfb8bd05defdf4afa0c02f9964ae83a29b4bc8",
+        "source": "12_Network_and_Internet_Troubleshooting.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 4\nEscalation and diagnostics\nWhen should I raise a network complaint?\nAfter basic checks, retrieve outage and provisioning status. Open NET_DOWN if the\nservice remains unavailable and no existing case covers it.\nHow quickly will support respond?\nP1 widespread outage: 30 minutes initial response. P2 individual outage: four hours initial\nresponse. These are not resolution guarantees.\nWhat information should be captured?"
+    },
+    {
+        "chunk_id": "538f11ecd26f0f80fd77e3cfbe5099816756d50b718beb059561d780d3b66a8c",
+        "source": "12_Network_and_Internet_Troubleshooting.pdf",
+        "page": 4,
+        "chunk_index": 1,
+        "content": "response. These are not resolution guarantees.\nWhat information should be captured?\nService ID, approximate location, symptom, start time, device type and troubleshooting\nalready attempted."
+    },
+    {
+        "chunk_id": "e3bcf5364797703156711f7784ef4637816c0378850c19b3a2253c46754f65bb",
+        "source": "13_SIM_eSIM_and_Number_Services.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 1\nNew SIM and activation\nHow do I activate a new SIM?\nComplete identity verification, select a plan and wait for provisioning confirmation. The\naccount must be eligible and the SIM assigned to it.\nWhy is my SIM not active?\nCheck KYC, account state and provisioning result. Pending activation is not active service.\nCan I use an eSIM?\nEligible compatible devices can use eSIM after identity verification. Obtain the activation\nprofile through an approved secure channel."
+    },
+    {
+        "chunk_id": "3f2f3426edaa4f73e0488f120b788ea48bf32b68f09ba1ea82bbc69769ec935b",
+        "source": "13_SIM_eSIM_and_Number_Services.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 2\nLost SIM and replacement\nI lost my phone. What should I do?\nRequest immediate suspension after ownership verification. A replacement SIM requires\nre-verification and provisioning.\nWill I keep my number?\nAn approved SIM replacement retains the existing service number and plan. Do not create\na new account unnecessarily.\nCan I share my activation QR code?\nNo. Treat it as a sensitive credential and never post it in chat."
+    },
+    {
+        "chunk_id": "c7f7d8f0d605348bc99ec39807e7ba3809b9470df741d431e878236e4cd04d1b",
+        "source": "13_SIM_eSIM_and_Number_Services.pdf",
+        "page": 3,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 3\nNumber portability\nCan I move my number to NovaTel?\nRequest a portability eligibility check, complete KYC and submit the transfer request. The\nfictional target is three business days after acceptance, subject to donor approval.\nWill my old balance transfer?\nPrepaid monetary balance and allowances from another operator do not transfer.\nCan I cancel a port request?\nCheck the current port state and cancellation eligibility through the portability service."
+    },
+    {
+        "chunk_id": "4df4a0afd5914d2589bf7a211ec38039748affc147c554de912fd8720d513a84",
+        "source": "13_SIM_eSIM_and_Number_Services.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 4\nService controls\nHow can I unblock a suspended number?\nVerify ownership and resolve the suspension reason. Submit restoration and check\nprovisioning confirmation.\nCan I change my registered contact?\nContact changes require re-verification. A secondary contact does not automatically gain\nbilling authority.\nCan I cancel my number?\nVerify ownership, disclose outstanding charges and obtain confirmation before\ntermination."
+    },
+    {
+        "chunk_id": "f97625e9a13ddc61ae614b62fd85a7f7aa14fe0fe8c445d8f300ab7acaeb3864",
+        "source": "14_Roaming_and_International_Services.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 1\nRoaming packs\nWhich international pack is available?\nIR799 costs INR 799 and includes 1 GB roaming data and 50 minutes for seven days in\neligible destinations.\nDoes IR799 work everywhere?\nNo. Check the live destination eligibility list before purchase. Domestic allowances do not\nautomatically apply abroad.\nWhen does the pack start?\nIR799 starts on first eligible roaming usage within 30 days of purchase; otherwise it\nexpires unused."
+    },
+    {
+        "chunk_id": "6b82126fff855f2d6d5e5c2de0e15609a63201d6f6102a4c6796c36673e6f12f",
+        "source": "14_Roaming_and_International_Services.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 2\nInternational calling\nIs international calling the same as roaming?\nNo. International calling is a call from the home network to another country; roaming is use\nof a foreign network.\nAre international calls unlimited?\nDomestic unlimited calling does not include international calls. Retrieve\ndestination-specific rates before quoting charges.\nCan I disable international calls?\nAn authenticated customer may request an international calling restriction through the\nservice tool."
+    },
+    {
+        "chunk_id": "e896b78c56284c3f502b361b8cb15aee1069c158ea7ed75b3f10cf94ad2004a8",
+        "source": "14_Roaming_and_International_Services.pdf",
+        "page": 3,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 3\nRoaming troubleshooting\nMy phone cannot connect abroad.\nConfirm roaming is enabled, check pack and destination eligibility, restart the device and\ntry automatic network selection.\nWhy did I get roaming charges despite a pack?\nInvestigate pack activation, destination eligibility, allowance exhaustion and usage outside\nvalidity.\nHow can I avoid unexpected charges?\nDisable data roaming when not needed and check live allowance before using high-data\napplications."
+    },
+    {
+        "chunk_id": "430ed353d6280dbed8e20f18c787b2e5bb1fb9853522d6ec70f7f34e6c5e480c",
+        "source": "15_Broadband_and_Home_Services.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 1\nOrdering broadband\nCan I get broadband at my address?\nUse the serviceability tool with the installation address. FIB499 is available only where\nnetwork capacity permits.\nWhat is included in FIB499?\nUp to 100 Mbps unlimited broadband for INR 499 monthly before tax.\nHow long does installation take?\nThe fictional target is three business days after serviceability and order acceptance,\nsubject to appointment availability."
+    },
+    {
+        "chunk_id": "39b0b4ee93a9171f41697d9eefd3ea843b249787ed487d9fee88b2695c8d7223",
+        "source": "15_Broadband_and_Home_Services.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 2\nMoving and changing service\nCan I move my broadband to another house?\nCheck serviceability at the new address, verify account ownership and submit a relocation\nrequest. Do not promise the same installation date.\nCan I upgrade speed?\nCheck the live catalogue and available network capacity. Confirm revised pricing before\nsubmission.\nCan I pause broadband?\nA temporary suspension request is subject to account eligibility; recurring charge\ntreatment must be confirmed before approval."
+    },
+    {
+        "chunk_id": "e34c9782fa359c252f0fa6a04cb0a3b564fb6500983048b0ecc19d60b6e43725",
+        "source": "15_Broadband_and_Home_Services.pdf",
+        "page": 3,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 3\nCancellation and equipment\nHow do I cancel broadband?\nVerify ownership, disclose outstanding charges and confirm termination. Return supplied\nequipment within 14 calendar days.\nWill I receive a final bill?\nYes, final postpaid or broadband charges are calculated through termination and any\napplicable adjustments.\nWhat if equipment is missing?\nRetrieve the equipment agreement and actual asset status; do not invent a replacement\nfee."
+    },
+    {
+        "chunk_id": "5ab469e48a0a6509013203d0b30094509737b6f6dddb5aa66e27d8f22eb3ebbf",
+        "source": "16_Complaints_and_Account_Support.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 1\nComplaint handling\nHow do I raise a complaint?\nVerify ownership, check for existing cases, capture issue category and impact, then submit\nand return the CASE identifier.\nHow do I track a complaint?\nAuthenticate and retrieve the live case status. OPEN, IN_PROGRESS,\nWAITING_CUSTOMER, RESOLVED and CLOSED are possible states.\nCan I reopen a complaint?\nA resolved case can be reopened within seven calendar days for the same issue."
+    },
+    {
+        "chunk_id": "9730cb3aef2bda2e43c735f723b8c8030fc8afe857ece7b4ab2b8564d1d0212c",
+        "source": "16_Complaints_and_Account_Support.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 2\nAccount and contact questions\nWhat documents do I need for a new connection?\nIndividual accounts require approved photo identity, address proof and verified contact\ndetails. Business accounts also require registration and authorized signatory evidence.\nCan my spouse manage my account?\nOnly if explicitly granted appropriate authority. Contact attachment alone does not confer\nbilling authority.\nHow do I update my address?\nProvide supporting evidence through an approved secure channel; account updates"
+    },
+    {
+        "chunk_id": "b97609979fcb8ccb147f408de9b38f90f34b4077b90d45ebded530b007f02acb",
+        "source": "16_Complaints_and_Account_Support.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "How do I update my address?\nProvide supporting evidence through an approved secure channel; account updates\nrequire verification."
+    },
+    {
+        "chunk_id": "85ab18d3d60b758aaa23ac1668bc6cf2b0921be3b1465cacd3c9aac6335f4d01",
+        "source": "16_Complaints_and_Account_Support.pdf",
+        "page": 3,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 3\nPrivacy and fraud\nSomeone opened an account in my name.\nVerify identity through secure support, restrict unauthorized disclosure and escalate\nsuspected fraud for investigation.\nShould I share my OTP with the chatbot?\nNo. Never disclose OTP, PIN, password or full card details in chat.\nCan I see another persons bill?\nOnly if the requester has verified authority over that account. Otherwise refuse disclosure."
+    },
+    {
+        "chunk_id": "3729418bdd1d134ae0dfcd2a4a449747b700bd0820046e22046559d577c1b55c",
+        "source": "16_Complaints_and_Account_Support.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY 4\nEscalation and resolution\nWhat is the response time for a billing complaint?\nP3 billing enquiry has a one-business-day initial response target. It is not a guaranteed\nresolution time.\nWhat if I am unhappy with the resolution?\nReopen within seven days for the same issue or request escalation through the approved\nsupport channel.\nCan the chatbot guarantee a refund or resolution?\nNo. It can explain policy and report verified workflow status, not promise an unapproved\noutcome."
+    },
+    {
+        "chunk_id": "e8d530884fbac1867e1a0e570f1eac12b0300312dd5cd60dd10062366e7d3525",
+        "source": "Account_Creation_and_KYC_Guide.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 1\nAccount Creation and KYC Guide\nDocument NT-ACC-001 | Version 1.0 | Fictional operator\nRequired documents\nIndividual accounts require one approved government-issued photo identity document, proof of\naddress and verified contact details. Business accounts additionally require business registration\nevidence and authorized signatory evidence. These are fictional workflow requirements, not legal\nguidance.\nAccount creation procedure"
+    },
+    {
+        "chunk_id": "7a39f53c5e9e65c490e3ba815238e0cb70358af993e31a5313a403ca4be58c19",
+        "source": "Account_Creation_and_KYC_Guide.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "guidance.\nAccount creation procedure\nLocate a VERIFIED customer and primary verified contact. Select Create Account, choose prepaid,\npostpaid or broadband, enter billing address and currency INR, select billing cycle for postpaid or\nbroadband, and validate. Save to generate an ACC identifier."
+    },
+    {
+        "chunk_id": "b9d8ce9637cfb4c2e54ac9a8ac61d75e823d8afaab05366380182332533c4e50",
+        "source": "Account_Creation_and_KYC_Guide.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 2\nActivation\nAttach the selected service and plan to the account. Confirm KYC status and serviceability. Postpaid\naccounts may require a deposit if credit review flags risk. Activate only after all required checks\npass.\nFailure handling\nMissing documents keep the account in PENDING_KYC. Failed credit review sets\nPENDING_REVIEW. Do not create a second account after a timeout; search using the original\nrequest reference. Account creation and service activation are separate operations."
+    },
+    {
+        "chunk_id": "2c1a6b469985ed8641d7ac631c3ad92eeb05a782fd52436d4fb630f169929691",
+        "source": "Account_Creation_and_KYC_Guide.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "request reference. Account creation and service activation are separate operations.\nQuick reference\nAccount type Billing model\nPrepaid Pay before usage\nPostpaid Monthly invoice\nBroadband Monthly invoice"
+    },
+    {
+        "chunk_id": "66cb24fa3dc66b8f2258c63bb2c4b72b0adc9809053ab042152603bc4fa1c5d3",
+        "source": "Account_Creation_and_KYC_Guide.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 4\nOperational reminder\nIndividual accounts require one approved government-issued photo identity document, proof of\naddress and verified contact details. Business accounts additionally require business registration\nevidence and authorized signatory evidence. These are fictional workflow requirements, not legal\nguidance.\nAlways verify customer authorization before accessing account data.\nRecord the request reference and\noutcome in the audit trail."
+    },
+    {
+        "chunk_id": "329ed6911e3bfc2af8246f42b7dd33a1e89acd0cac7d51332e7aef0e2da2296e",
+        "source": "Billing_and_Payment_Guide.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 1\nBilling and Payment Guide\nDocument NT-BIL-001 | Version 1.0 | Fictional operator\nBilling cycle\nPostpaid and broadband invoices are generated monthly on the assigned cycle date. Payment is\ndue 15 calendar days after invoice generation. Prepaid services do not receive recurring monthly\ninvoices.\nOutstanding balance\nOutstanding balance equals unpaid invoice charges plus posted adjustments minus applied\npayments and credits. Pending payments are not deducted until posted. Retrieve the current"
+    },
+    {
+        "chunk_id": "ccbe3590188343e6145d27ce7f574e665ba7d08a7a7ed353a1a014f0fa1644d4",
+        "source": "Billing_and_Payment_Guide.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "payments and credits. Pending payments are not deducted until posted. Retrieve the current\nbalance from the billing system rather than relying on policy documents."
+    },
+    {
+        "chunk_id": "1e2284656e8a91e886982dc5db5fa24306d0071628424b799a76b1667441b3d3",
+        "source": "Billing_and_Payment_Guide.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 2\nPayment methods\nSupported methods are UPI, card, net banking and authorized retail payment. Online payments\nnormally post within 30 minutes; retail payments may take 24 hours. Never ask customers for OTP,\nPIN or full card details.\nLate fees and disputes\nA late fee of INR 50 may be applied once per overdue invoice after a 5-day grace period. A\nconfirmed duplicate payment is handled under REF policy. Open a BILL_ERR case for incorrect\ncharges and provide the invoice reference.\nQuick reference"
+    },
+    {
+        "chunk_id": "4a9e7b2fecd69c712e339a4eadea8d2c2e617c7688ffc48c32e4a34a9de99d4b",
+        "source": "Billing_and_Payment_Guide.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "charges and provide the invoice reference.\nQuick reference\nEvent Timing\nPayment due 15 calendar days\nGrace period 5 days after due date\nOnline posting Normally 30 minutes\nRetail posting Up to 24 hours"
+    },
+    {
+        "chunk_id": "e29fbfcb7c93b40e1bdf9d08cc686d66c870fae013624bee8ae71958dd21c49b",
+        "source": "Billing_and_Payment_Guide.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 4\nOperational reminder\nPostpaid and broadband invoices are generated monthly on the assigned cycle date. Payment is\ndue 15 calendar days after invoice generation. Prepaid services do not receive recurring monthly\ninvoices.\nAlways verify customer authorization before accessing account data.\nRecord the request reference and\noutcome in the audit trail."
+    },
+    {
+        "chunk_id": "d65a732a833c52e88ce226d9df9848d7adb0ecf7bd2cc2c6c64999397ea36f64",
+        "source": "Case_and_Issue_Management.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 1\nCase and Issue Management\nDocument NT-CAS-001 | Version 1.0 | Fictional operator\nCreate case\nVerify account ownership, search for open cases on the same issue, select category, record\nsummary and impact, then submit. The system returns a CASE identifier. Link invoice or service\nidentifiers where relevant.\nIssue categories\nBILL_ERR covers incorrect charges; DUP_PAY covers duplicate payments; RECH_FAIL covers"
+    },
+    {
+        "chunk_id": "e57550f7ef3a6195f40af4768a47a11c0b23d96de6a32986a8ce29a6997b92ed",
+        "source": "Case_and_Issue_Management.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "Issue categories\nBILL_ERR covers incorrect charges; DUP_PAY covers duplicate payments; RECH_FAIL covers\nfailed recharge; NET_DOWN covers service outage; KYC_FAIL covers verification failure. REF is\nthe refund case category."
+    },
+    {
+        "chunk_id": "423f2a77c862d1896135e2c910cae98c8c42dbd47d6a7040c71d96f41fadcf5b",
+        "source": "Case_and_Issue_Management.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 2\nEscalation and SLA\nP1 widespread outage: initial response within 30 minutes. P2 individual service outage: initial\nresponse within 4 hours. P3 billing enquiry: initial response within 1 business day. These are\nresponse targets, not guaranteed resolution times.\nLifecycle\nCases move from OPEN to IN_PROGRESS to RESOLVED to CLOSED. WAITING_CUSTOMER is\nused when evidence is required. Reopen a resolved case within 7 calendar days if the same issue\npersists. Log every status change.\nQuick reference"
+    },
+    {
+        "chunk_id": "37233d894d11bfcc09b242f535427411b273a4497275e664397db5a97a888bf8",
+        "source": "Case_and_Issue_Management.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "persists. Log every status change.\nQuick reference\nPriority Example Initial response\nP1 Widespread outage 30 minutes\nP2 Individual outage 4 hours\nP3 Billing enquiry 1 business day"
+    },
+    {
+        "chunk_id": "f01e75664e2b8e54f6b6a60a2b18f5d95a10258c3d2439ae4ec90581e30217bd",
+        "source": "Case_and_Issue_Management.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 4\nOperational reminder\nVerify account ownership, search for open cases on the same issue, select category, record\nsummary and impact, then submit. The system returns a CASE identifier. Link invoice or service\nidentifiers where relevant.\nAlways verify customer authorization before accessing account data.\nRecord the request reference and\noutcome in the audit trail."
+    },
+    {
+        "chunk_id": "c233b009d16cba78f94a356b15248f6c0a45a24f4edd42106bb23fc148ee5139",
+        "source": "Customer_Management_Guide.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 1\nCustomer Management Guide\nDocument NT-CUS-001 | Version 1.0 | Fictional operator\nCustomer creation\nSearch existing customers by verified phone or email to prevent duplicate profiles. Select Create\nCustomer, choose individual or business, enter legal name and verified identity reference, then\nsave. The system generates a CUS identifier.\nAttach contact\nOpen the customer profile, select Contacts > Add Contact, enter name, relationship, phone and"
+    },
+    {
+        "chunk_id": "8b8a63394d6cc9a8de301733403701a1f7628b448aff62920ac1e22faede8dac",
+        "source": "Customer_Management_Guide.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "Attach contact\nOpen the customer profile, select Contacts > Add Contact, enter name, relationship, phone and\nemail. Verify the contact using OTP or approved verification workflow. Mark one verified contact as\nprimary and save. A contact does not automatically gain billing authority."
+    },
+    {
+        "chunk_id": "5e25d80b844f715fc6fa5840ac5c387d5bf5c0132e8711cace77f908f932f24e",
+        "source": "Customer_Management_Guide.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 2\nCustomer validation\nA customer must be VERIFIED before an account can be activated. Pending identity verification sets\nstatus PENDING_KYC. Duplicate candidates must be reviewed manually; never merge\nautomatically.\nUpdates and privacy\nAddress changes require supporting evidence. Contact changes require re-verification. Record\nactor, timestamp and reason for all updates. Mask identity references in logs and customer-facing\nresponses.\nQuick reference\nStatus Meaning"
+    },
+    {
+        "chunk_id": "029c448c00d8045122b7be5ede57f827b20db0e5e06362b70771fbde755e0278",
+        "source": "Customer_Management_Guide.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "responses.\nQuick reference\nStatus Meaning\nPENDING_KYC Verification incomplete\nVERIFIED Identity verified\nSUSPENDED Profile restricted"
+    },
+    {
+        "chunk_id": "61fa3119609332181f7b5facf2f7fc095c4c31d512eb6a8848ff3d0365aeaa51",
+        "source": "Customer_Management_Guide.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 4\nOperational reminder\nSearch existing customers by verified phone or email to prevent duplicate profiles. Select Create\nCustomer, choose individual or business, enter legal name and verified identity reference, then\nsave. The system generates a CUS identifier.\nAlways verify customer authorization before accessing account data.\nRecord the request reference and\noutcome in the audit trail."
+    },
+    {
+        "chunk_id": "d98675f73e7437ce07acca898a65a0d9db737d018a897a87cd8149152acd593b",
+        "source": "Customer_Support_FAQ.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 1\nCustomer Support FAQ\nDocument NT-FAQ-001 | Version 1.0 | Fictional operator\nPayments and refunds\nQ: I paid twice. What should I do? A: Provide both payment references for duplicate payment review.\nApproved refunds take 5-7 business days. Q: Can I get unused prepaid data refunded? A: No.\nPlans and billing\nQ: Which plan includes 75 GB monthly? A: POST599. Q: When is my bill due? A: 15 calendar days\nafter invoice generation. Q: What is my current balance? A: The agent must query the live billing"
+    },
+    {
+        "chunk_id": "dfcb50a400d40d71fd4e59c59d380cfe5f10e598f890b348d578887ba0a1d3a8",
+        "source": "Customer_Support_FAQ.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "after invoice generation. Q: What is my current balance? A: The agent must query the live billing\nservice."
+    },
+    {
+        "chunk_id": "15fe70f249a561aa11fa0cf80e55d3c1bf79729ecc60fe585d4cbba8931ffdb1",
+        "source": "Customer_Support_FAQ.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 2\nAccounts and contacts\nQ: Can I activate an account without KYC? A: No. Q: Can a secondary contact authorize a refund?\nA: Only if explicitly granted the necessary authority; contact attachment alone does not confer billing\nauthority.\nComplaints and service\nQ: How do I track my complaint? A: Provide your CASE identifier after authentication. Q: When does\na postpaid downgrade apply? A: Next billing cycle. Q: Can I reopen a resolved case? A: Within 7\ncalendar days for the same issue."
+    },
+    {
+        "chunk_id": "30abe47d9f03e7da6383873cb8ba833ebb5a001f61f1dbd3baf7f7409ce4ddaf",
+        "source": "Customer_Support_FAQ.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "calendar days for the same issue.\nQuick reference\nAbbreviation Meaning\nKYC Know Your Customer\nSLA Service Level Agreement\nOTP One-Time Password\nACC Account identifier prefix"
+    },
+    {
+        "chunk_id": "1646851a898e2d0fdfccf179dd10165dc79450306449db74de057dda684cfe2c",
+        "source": "Customer_Support_FAQ.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 4\nOperational reminder\nQ: I paid twice. What should I do? A: Provide both payment references for duplicate payment review.\nApproved refunds take 5-7 business days. Q: Can I get unused prepaid data refunded? A: No.\nAlways verify customer authorization before accessing account data.\nRecord the request reference and\noutcome in the audit trail."
+    },
+    {
+        "chunk_id": "6f8302eb7de783d0be373b50ff2e312e5daa402596152f18fdadaee540f30000",
+        "source": "Plans_and_Offers_Catalogue.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 1\nPlans and Offers Catalogue\nDocument NT-PLN-001 | Version 1.0 | Fictional operator\nPrepaid plans\nPRE199 costs INR 199 for 28 days, includes 1 GB/day and unlimited domestic calls. PRE299 costs\nINR 299 for 28 days, includes 2 GB/day and unlimited domestic calls. Both include 100 SMS/day.\nPostpaid plans\nPOST399 includes 40 GB/month and unlimited domestic calls for INR 399/month before tax.\nPOST599 includes 75 GB/month and unlimited domestic calls for INR 599/month before tax. Unused"
+    },
+    {
+        "chunk_id": "648aca36b1b4969f106549326f9dd67adab7f128be0c4e894882531274c7299b",
+        "source": "Plans_and_Offers_Catalogue.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "POST599 includes 75 GB/month and unlimited domestic calls for INR 599/month before tax. Unused\npostpaid data does not roll over."
+    },
+    {
+        "chunk_id": "1ff7c4ffb82a3b97427724d29cc4c6e71dd7600d59ec0c8675c8048cb35c3035",
+        "source": "Plans_and_Offers_Catalogue.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 2\nBroadband and roaming\nFIB499 provides 100 Mbps unlimited broadband for INR 499/month before tax, subject to\nserviceability. IR799 provides 1 GB roaming data and 50 minutes for 7 days in eligible destinations;\nconfirm destination eligibility before purchase.\nOffers\nWELCOME50 grants INR 50 non-refundable promotional credit to new postpaid customers after\ntheir first paid invoice. One redemption per customer. Offers cannot be combined. Prices and\nbenefits are fictional test catalogue values."
+    },
+    {
+        "chunk_id": "87512403a0af4f2cdf43b41834eda8e11a395d8c3e0a9a34aa4d81d5b1dd45d7",
+        "source": "Plans_and_Offers_Catalogue.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "benefits are fictional test catalogue values.\nQuick reference\nCode Price INR Allowance\nPRE199 199 1 GB/day; 28 days\nPRE299 299 2 GB/day; 28 days\nPOST399 399 40 GB/month\nPOST599 599 75 GB/month\nFIB499 499 100 Mbps\nIR799 799 1 GB; 7 days"
+    },
+    {
+        "chunk_id": "51d24ca62d77eb0833b32f8a60b7c73af1ebde3aae39088077273891fbf9514f",
+        "source": "Plans_and_Offers_Catalogue.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 4\nOperational reminder\nPRE199 costs INR 199 for 28 days, includes 1 GB/day and unlimited domestic calls. PRE299 costs\nINR 299 for 28 days, includes 2 GB/day and unlimited domestic calls. Both include 100 SMS/day.\nAlways verify customer authorization before accessing account data.\nRecord the request reference and\noutcome in the audit trail."
+    },
+    {
+        "chunk_id": "8a46900e228d30af3f06c569733f5e899b14f363577cfb332e9a41e1a24d2960",
+        "source": "Refund_and_Adjustment_Policy.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 1\nRefund and Adjustment Policy\nDocument NT-REF-001 | Version 1.0 | Fictional operator\nEligibility\nDuplicate payments, confirmed billing errors and failed recharges with a successful debit qualify for\nreview. Unused prepaid allowances and voluntary cancellations are not refundable. Promotional\ncredits cannot be converted to cash.\nRefund processing\nVerify customer ownership, invoice ID, payment reference and original payment method. Create a"
+    },
+    {
+        "chunk_id": "fbc40af7bf9306d1dc743a7cf68342c6c3ce12152503999d81db1e21c5fa078e",
+        "source": "Refund_and_Adjustment_Policy.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "Verify customer ownership, invoice ID, payment reference and original payment method. Create a\nREF case and check for an existing refund before submitting. Approved refunds return to the original\npayment method within 5-7 business days. Failed recharge investigations take up to 48 hours."
+    },
+    {
+        "chunk_id": "86c7844d761717b79e03a9192890d3ecb97bef42973887681a725adc92040877",
+        "source": "Refund_and_Adjustment_Policy.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 2\nApproval matrix\nRefunds up to INR 500 require supervisor approval. Amounts above INR 500 require finance\napproval. No agent may bypass approval. A billing adjustment is a ledger credit, not a cash refund.\nExceptions\nIf the original payment method is unavailable, escalate to finance. Disputed charges remain payable\nunless a supervisor authorizes a temporary hold. Record the reason code DUP_PAY, BILL_ERR or\nRECH_FAIL.\nQuick reference\nReason code Meaning Target"
+    },
+    {
+        "chunk_id": "68d0db56a386337b1325838dd64760063b8f1ca307047125e2638776542fdbec",
+        "source": "Refund_and_Adjustment_Policy.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "RECH_FAIL.\nQuick reference\nReason code Meaning Target\nDUP_PAY Duplicate payment 5-7 business days after\napproval\nBILL_ERR Billing error 5-7 business days after\napproval\nRECH_FAIL Failed recharge 48 hours investigation"
+    },
+    {
+        "chunk_id": "aee26f0966bf83ebf66eeb6ea15df309f30de61b02753805860dcd99584b0589",
+        "source": "Refund_and_Adjustment_Policy.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 4\nOperational reminder\nDuplicate payments, confirmed billing errors and failed recharges with a successful debit qualify for\nreview. Unused prepaid allowances and voluntary cancellations are not refundable. Promotional\ncredits cannot be converted to cash.\nAlways verify customer authorization before accessing account data.\nRecord the request reference and\noutcome in the audit trail."
+    },
+    {
+        "chunk_id": "702dfae0dbecace350318f2f4fae1aa8bbb147b21c9bef95e46a10538a904c4d",
+        "source": "Service_and_Subscription_Guide.pdf",
+        "page": 0,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 1\nService and Subscription Guide\nDocument NT-SVC-001 | Version 1.0 | Fictional operator\nSIM activation\nVerify customer and account status, assign an available SIM identifier, attach the selected prepaid\nor postpaid plan, submit activation and wait for provisioning confirmation. Do not mark active until\nprovisioning succeeds.\nPlan changes\nPrepaid plan changes normally take effect on the next recharge. Postpaid upgrades take effect"
+    },
+    {
+        "chunk_id": "3130dd8488047f985e5f559ac5e8e80697de191a506819d4f3d6c636ab0b468d",
+        "source": "Service_and_Subscription_Guide.pdf",
+        "page": 0,
+        "chunk_index": 1,
+        "content": "Plan changes\nPrepaid plan changes normally take effect on the next recharge. Postpaid upgrades take effect\nimmediately with prorated charges; downgrades take effect on the next billing cycle. Confirm pricing\nand effective date before submitting."
+    },
+    {
+        "chunk_id": "03f5537cadcfe37acba7e91fdb9489a4f7447766ae4229432a0d665f7faf72db",
+        "source": "Service_and_Subscription_Guide.pdf",
+        "page": 2,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 2\nSuspension and restoration\nLost SIM requests require identity verification and immediate service suspension. Restoration\nrequires verification and resolution of the suspension reason. Overdue accounts may be suspended\nfollowing notice; payment alone does not guarantee immediate restoration.\nTermination\nVerify ownership, disclose outstanding charges, confirm cancellation and submit termination.\nBroadband equipment must be returned within 14 calendar days. Final postpaid charges appear on"
+    },
+    {
+        "chunk_id": "758955240550e3c2339bbb0c40c5f8b8aedef38c95df7ef35bdd5739defa0671",
+        "source": "Service_and_Subscription_Guide.pdf",
+        "page": 2,
+        "chunk_index": 1,
+        "content": "Broadband equipment must be returned within 14 calendar days. Final postpaid charges appear on\na final invoice. Unused prepaid allowances are not refundable.\nQuick reference\nAction Effective timing\nPostpaid upgrade Immediate; prorated\nPostpaid downgrade Next billing cycle\nPrepaid change Next recharge"
+    },
+    {
+        "chunk_id": "c3486df5bbd9becba7933054536eacfa9dc702f30cdb0b21183f6cb182ca4035",
+        "source": "Service_and_Subscription_Guide.pdf",
+        "page": 4,
+        "chunk_index": 0,
+        "content": "SYNTHETIC TRAINING DATA | INTERNAL DEMO ONLY Page 4\nOperational reminder\nVerify customer and account status, assign an available SIM identifier, attach the selected prepaid\nor postpaid plan, submit activation and wait for provisioning confirmation. Do not mark active until\nprovisioning succeeds.\nAlways verify customer authorization before accessing account data.\nRecord the request reference and\noutcome in the audit trail."
+    }
+]

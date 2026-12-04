@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: novatel-billing-ai-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: BILLING_DATABASE_URL
+        sync: false
+      - key: CHECKPOINT_DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: COHERE_API_KEY
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: NOVATEL_LOCAL_DOCKER_REDIS
+        value: "0"
